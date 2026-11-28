@@ -8,8 +8,8 @@
   "launch_handler": {
     "client_mode": "focus-existing"
   },
-  "theme_color": "#6d28d9",
-  "background_color": "#667eea",
+  "theme_color": "#ffffff",
+  "background_color": "#f6f7f9",
   "categories": [
     "productivity",
     "utilities",

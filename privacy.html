@@ -91,7 +91,7 @@
     <div class="legal-container">
         <div class="legal-header">
             <h1>Privacy Policy</h1>
-            <p>Effective: November 19, 2026</p>
+            <p>Effective: November 28, 2026</p>
         </div>
         <div class="legal-body">
             <h2>1. Overview</h2>
@@ -135,19 +135,25 @@
                 In the viewer it also records that you opened an image, and whether it worked.
                 Alongside that: whether the file was one of our examples or your own, whether it
                 came from your computer or from a web address, whether it was a plate or a single
-                image, which button or link you used to open it, which kind of file it was
+                image, which button or link you used to open it (including a thumbnail in the strip of a project's images under an open image, a card in the row of images you opened last, an example opened from the What's new window, or an example opened from the start page while your library is empty), which kind of file it was
                 (OME-ZARR, an Opera Phenix / Harmony plate, a Yokogawa CellVoyager plate, a Molecular Devices ImageXpress plate, a Zeiss CZI or LSM file, a Leica LIF or LOF file or XLEF folder, a Nikon ND2 file, an Olympus VSI or OIR file, OME-TIFF, a TIFF or ImageJ TIFF file, or a slide from
                 Aperio, Leica, Philips, Hamamatsu, DICOM, 3DHISTECH, Roche Ventana or Akoya), and
                 which version of the viewer you were running, and how the viewer page was loaded:
                 fresh or in a new tab, reloaded, or with the Back or Forward button. For an OME-ZARR file, the version of
                 the format it declares, such as 0.5. If it failed, the reason it failed, and when the file is one the viewer could not read,
-                what kind of dataset it holds, such as a plate. If it
+                what kind of dataset it holds, such as a plate or a scene of several images. If it
                 failed because the file uses a version of the OME-ZARR format the viewer cannot
                 read yet, the version number the file declares, such as 0.6.
                 Whether you were looking at the image flat or in 3D, and when you switched between
                 the two. If 3D could not read the data, a short reason, such as the data being too
                 big for 3D. When that reason is not one we expected, the kind of error your browser
-                reported, such as your graphics card refusing to draw the image.
+                reported, such as your graphics card refusing to draw the image. When 3D could not
+                use the image's layout, which part of it, such as the image being rotated by its
+                metadata or having no z axis.
+                When you close the What's new window: which release it showed, whether it opened by
+                itself, from the Help menu or from the start page's links, how many releases and changes it held, how many of
+                its changes you looked at and which ones, by their place in its list, which changes you opened a guide or an example from,
+                and how you closed it.
                 When you open a single file, from your computer or from a web address, the kind
                 of file it is, judged from the ending of its name, such as .czi, before the viewer reads it. That
                 includes kinds the viewer cannot open yet. If an open failed for a reason we did not expect, the kind of error
@@ -162,9 +168,11 @@
                 itself or the name of the server.
             </p>
             <p>
-                Each of those is one of a few set answers, chosen from a list we wrote. The one
-                exception is the format version. It can only ever be a short number like 0.6, and
-                anything else in that field is recorded as "other". Nothing you type or select can
+                Each of those is one of a few set answers, chosen from a list we wrote, or a count or
+                a place in a list. There are two exceptions. The format version can only ever be a
+                short number like 0.6, and anything else in that field is recorded as "other". The
+                What's new release is one of our own release names, such as 2026-11-project-gallery,
+                and anything not shaped like one is refused. Nothing you type or select can
                 end up here as you wrote it: of a file's name or a web address, only the ending and
                 the kind of place are used, matched against our list.
             </p>
