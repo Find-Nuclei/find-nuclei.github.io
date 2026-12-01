@@ -163,7 +163,7 @@ function stripQuery(u) {
 // replaces the first occurrence, and a mention in a comment would swallow it.
 // The generator asserts exactly one occurrence of each, so this cannot regress
 // silently.
-const BUILD_ID = '49a65cdf7e92';
+const BUILD_ID = 'e906ce535c2e';
 const PRECACHE_PATHS = [
     "assets/10501752-B-hwQ8_O.jpg",
     "assets/3d-allen-colony-DSWBz49A.jpg",
@@ -208,21 +208,21 @@ const PRECACHE_PATHS = [
     "assets/cpg-CPBroadPhenixC1PlaneP1-D2p_SfBC.jpg",
     "assets/cpg-CPBroadPhenixNC1PlaneP1-BKkKcyCK.jpg",
     "assets/cpg-Dest210726-160150-E9RrWjZB.jpg",
-    "assets/czi-directory-worker-CMmMpf3M.js",
+    "assets/czi-directory-worker-DhHfcGWE.js",
     "assets/czi-jxr-worker-IjqnX0MW.js",
     "assets/fetch-CJQhNoaL.js",
-    "assets/fn-plate-tables-5FAf6K0b.js",
+    "assets/fn-plate-tables-DXoW_0om.js",
     "assets/format-bodipy2-dfo-rep1-bqpreiPD.jpg",
     "assets/format-hamamatsu-2-dicom-MXY7hKcf.jpg",
     "assets/format-leica-fluorescence-1-D0NMToQP.jpg",
     "assets/gzip-BduOtoNN.js",
     "assets/harmony-index-worker-BB2Uwooz.js",
     "assets/index-BzYdOApx.css",
+    "assets/index-CHBcdWLs.js",
     "assets/index-CI0Eyzzp.js",
-    "assets/index-CQm_h2pP.js",
-    "assets/index-Ctzs5-Io.js",
-    "assets/index-D0j6BMOE.js",
+    "assets/index-CvzmwUCb.js",
     "assets/index-DSGHM4gd.js",
+    "assets/index-jLI1iKJw.js",
     "assets/jpegxr-B8hufdT0.js",
     "assets/landing-bbbc013-d7-dark-DyTdjbJL.webp",
     "assets/landing-bbbc013-d7-light-D4nJFukU.webp",
@@ -235,7 +235,7 @@ const PRECACHE_PATHS = [
     "assets/tcga-TCGA-49-4514-DX1-BEEI5SZq.jpg",
     "assets/tcga-TCGA-AO-A1KP-DX1-D9DKknO0.jpg",
     "assets/tcga-TCGA-AZ-5407-DX1-BBK3kO6b.jpg",
-    "assets/viewer-3d-CqqdPuep.js",
+    "assets/viewer-3d-a0KDX_x6.js",
     "assets/viewer-3d-build.worker-Bu7H7GKh.js",
     "assets/viewer-3d-grow3d.worker-q5fjwhup.js",
     "assets/viewer-3d-label-read.worker-BXu7SpM8.js",
