@@ -1,0 +1,824 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://find-nuclei.github.io/schemas/view/v1.json",
+  "title": "Find Nuclei Darkroom panel recipe (view/v1)",
+  "description": "Everything a Darkroom panel needs to make its picture again: where the image is, what part of it, how it looks, which annotations it shows and the 3D view.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "view/v1"
+    },
+    "source": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "local"
+            },
+            "handleKey": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "entry": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "series": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "recordId": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "handleKey",
+            "name"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "url"
+            },
+            "url": {
+              "type": "string"
+            },
+            "entry": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "series": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "url"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "run-field"
+            },
+            "runId": {
+              "type": "string"
+            },
+            "wellId": {
+              "type": "string"
+            },
+            "fieldIndex": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "phenotypeBundle": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "runId",
+            "wellId",
+            "fieldIndex"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "platform-image"
+            },
+            "imageId": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "imageId"
+          ]
+        }
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "where": {
+      "type": "object",
+      "properties": {
+        "z": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "t": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "region": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "width": {
+                  "type": "number"
+                },
+                "height": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "x",
+                "y",
+                "width",
+                "height"
+              ]
+            }
+          ]
+        },
+        "imageSize": {
+          "type": "object",
+          "properties": {
+            "width": {
+              "type": "number"
+            },
+            "height": {
+              "type": "number"
+            },
+            "depth": {
+              "type": "number"
+            },
+            "times": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "How many time points the series has; 1 when absent."
+            }
+          },
+          "required": [
+            "width",
+            "height",
+            "depth"
+          ]
+        },
+        "projection": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "max",
+                    "mean",
+                    "min"
+                  ]
+                },
+                "zStart": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "zEnd": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "mode",
+                "zStart",
+                "zEnd"
+              ]
+            }
+          ]
+        },
+        "view": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "enum": [
+                    "field",
+                    "grid",
+                    "plate"
+                  ]
+                },
+                "well": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "field": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "mode"
+              ]
+            }
+          ]
+        },
+        "rotation": {
+          "type": "number"
+        },
+        "mirror": {
+          "type": "boolean"
+        },
+        "plate": {
+          "description": "A plate view's mosaic (mode plate): one field's size and each well's corner in mosaic pixels, as the viewer lays it out, with the condition the plate states as lines. The gaps between wells are not physical.",
+          "type": "object",
+          "properties": {
+            "field": {
+              "type": "object",
+              "properties": {
+                "width": { "type": "number", "exclusiveMinimum": 0 },
+                "height": { "type": "number", "exclusiveMinimum": 0 }
+              },
+              "required": ["width", "height"]
+            },
+            "labels": { "description": "What the wells' labels say: the viewer's Label state, or the Image tab's Well labels.", "enum": ["both", "name", "off"] },
+            "columns": { "description": "The plate's wells-table columns.", "type": "array", "items": { "type": "string" } },
+            "parts": { "description": "The label parts (well:<column>) the condition lines follow.", "type": "array", "items": { "type": "string" } },
+            "annotations": {
+              "description": "The wells table's annotation columns as the viewer's Label picker lists them: key, the name shown, and whether the values are words or numbers.",
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": { "key": { "type": "string" }, "label": { "type": "string" }, "kind": { "enum": ["text", "number"] } },
+                "required": ["key", "kind"]
+              }
+            },
+            "wells": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "well": { "type": "string" },
+                  "x": { "type": "number" },
+                  "y": { "type": "number" },
+                  "facts": {
+                    "description": "The well's compound, control type, dose and unit as its plate states them, for the plate map.",
+                    "type": "object",
+                    "properties": {
+                      "compound": { "type": ["string", "null"] },
+                      "control": { "type": ["string", "null"] },
+                      "dose": { "type": ["number", "null"] },
+                      "unit": { "type": ["string", "null"] }
+                    }
+                  },
+                  "values": {
+                    "description": "The well's value of each annotation column: words, a number, or null for none.",
+                    "type": "object",
+                    "additionalProperties": { "type": ["string", "number", "null"] }
+                  },
+                  "condition": {
+                    "description": "The condition the plate states, as the lines the viewer writes it on (compound, then dose and unit). Empty: none. One text or null in a recipe made before.",
+                    "oneOf": [
+                      { "type": "array", "items": { "type": "string" } },
+                      { "type": ["string", "null"] }
+                    ]
+                  }
+                },
+                "required": ["well", "x", "y"]
+              }
+            }
+          },
+          "required": ["field", "wells"]
+        },
+        "pixelAspect": {
+          "description": "The shape one level-0 pixel is drawn at, [x, y], the finer axis 1, when X and Y sizes differ. Absent: square.",
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "z",
+        "t",
+        "imageSize"
+      ]
+    },
+    "look": {
+      "type": "object",
+      "properties": {
+        "channels": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "index": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "color": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "start": {
+                    "type": "number"
+                  },
+                  "end": {
+                    "type": "number"
+                  },
+                  "active": {
+                    "type": "boolean"
+                  },
+                  "invert": {
+                    "type": "boolean"
+                  },
+                  "gamma": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "index",
+                  "name",
+                  "color",
+                  "start",
+                  "end",
+                  "active",
+                  "invert"
+                ]
+              }
+            }
+          ]
+        },
+        "masks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "visible": {
+                "type": "boolean"
+              },
+              "mode": {
+                "enum": [
+                  "fill",
+                  "outline",
+                  "both",
+                  "none"
+                ]
+              },
+              "colorBy": {
+                "type": "string",
+                "pattern": "^(random|solid|one|phenotype|category:[^:\\s]+|heatmap:[^:\\s]+:[a-z0-9_-]+)$"
+              },
+              "color": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  }
+                ]
+              },
+              "opacity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "id": {
+                "type": "string"
+              },
+              "contourWidth": {
+                "type": "number"
+              },
+              "colorRange": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "visible",
+              "mode",
+              "colorBy",
+              "color",
+              "opacity"
+            ]
+          }
+        },
+        "maskOrder": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "display": {
+          "type": "object",
+          "properties": {
+            "grayscale": {
+              "type": "boolean"
+            },
+            "invert": {
+              "type": "boolean"
+            },
+            "icc": {
+              "type": "boolean"
+            },
+            "background": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          },
+          "required": [
+            "grayscale",
+            "invert",
+            "icc",
+            "background"
+          ]
+        },
+        "calibration": {
+          "type": "object",
+          "properties": {
+            "pixelSize": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "z": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "unit": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "x",
+                    "y",
+                    "unit"
+                  ]
+                }
+              ]
+            },
+            "magnification": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "origin": {
+              "enum": [
+                "file",
+                "reader",
+                null
+              ]
+            }
+          },
+          "required": [
+            "pixelSize"
+          ]
+        }
+      },
+      "required": [
+        "channels",
+        "masks",
+        "maskOrder",
+        "display",
+        "calibration"
+      ]
+    },
+    "annotations": {
+      "type": "object",
+      "properties": {
+        "show": {
+          "type": "boolean"
+        },
+        "assetKey": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "imageUpdatedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outline": {
+          "type": "boolean",
+          "description": "Drawn as outlines only, with no fill: an inset's picture asks for it. Absent: as the set says."
+        },
+        "viewerKey": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The content key of the viewer's annotation set when the panel last took it; null when the viewer had none. Absent: the panel's own copy is compared."
+        },
+        "viewerBase": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The viewer's annotation set when the panel last took it, as one content fingerprint per annotation id: the base of the merge that takes the viewer's newer annotations. Absent on a recipe from before 2026-12-02."
+        }
+      },
+      "required": [
+        "show"
+      ]
+    },
+    "lookSetAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time",
+      "description": "When the panel's look was last set (made from the image's view, or Edit display's Done), ISO. The host compares it with the time of the image's own look before it gives the image this one. Absent on a recipe from before 2026-12-01."
+    },
+    "view3d": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "view": {
+              "enum": [
+                "xy",
+                "xz",
+                "yz",
+                "render"
+              ]
+            },
+            "position": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "camera": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "target": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "distance": {
+                      "type": "number"
+                    },
+                    "front": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "up": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  },
+                  "required": [
+                    "target",
+                    "distance",
+                    "front",
+                    "up"
+                  ]
+                }
+              ]
+            },
+            "planeSpan": {
+              "description": "A plane panel's zoom as the world units across its picture's width, whatever its pixels. Null: the plane's own fit, or an old recipe's planeZoom.",
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              ]
+            },
+            "planeZoom": {
+              "description": "An old recipe's plane zoom, world units per CSS pixel of the picture drawn; read, turned into planeSpan, written null.",
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "renderMode": {
+              "enum": [
+                "mip",
+                "composite"
+              ]
+            },
+            "draws": {
+              "enum": [
+                "volume",
+                "slices",
+                "both"
+              ]
+            },
+            "crop": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "min": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "max": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "rotation": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "min",
+                    "max"
+                  ]
+                }
+              ]
+            },
+            "convention": {
+              "enum": [
+                "array",
+                "medical"
+              ]
+            },
+            "look3d": {
+              "description": "The viewer's 3D look parameters as text, as its link writes them. Without l3s (a recipe made before the labels' look was kept), each label keeps its own default look.",
+              "type": "object",
+              "properties": {
+                "l3s": {
+                  "description": "The labels shown as Surface (filled shells), comma separated, as the link's entries (an embedded label's id, ext:<name> for another); the others are Volumetric (glass rims). Empty: none is Surface.",
+                  "type": "string"
+                },
+                "l3c": {
+                  "description": "The labels whose 3D look was chosen, comma separated, as in l3s. Only with l3s.",
+                  "type": "string"
+                }
+              },
+              "dependentRequired": {
+                "l3c": [
+                  "l3s"
+                ]
+              },
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "planeCenter": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "planeTransform": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "guides": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "view",
+            "position",
+            "renderMode",
+            "draws",
+            "convention",
+            "look3d"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "source",
+    "title",
+    "where",
+    "look",
+    "annotations"
+  ]
+}
