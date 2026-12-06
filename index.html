@@ -126,7 +126,19 @@
         };
       })();
     </script>
-    <script async src="https://fn-stats.find-nuclei.workers.dev/fn.js"></script>
+    <script>
+      /* fn-tracker-loader */
+      /*
+        The stats tracker, async, on every page but a Darkroom slideshow's presenter window
+        (?presenter=...): a second window of the same person, not a visit.
+      */
+      if (!/[?&]presenter=[^&]/.test(location.search)) {
+        var fnTracker = document.createElement('script');
+        fnTracker.async = true;
+        fnTracker.src = 'https://fn-stats.find-nuclei.workers.dev/fn.js';
+        document.head.appendChild(fnTracker);
+      }
+    </script>
     <style>
         * {
             margin: 0;
@@ -209,7 +221,7 @@
             font-size: var(--fn-font-size-sm, 0.875rem);
         }
     </style>
-  <script type="module" crossorigin src="./assets/index-Dz8h4utd.js"></script>
+  <script type="module" crossorigin src="./assets/index-CZWzCirc.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BCuYzuC4.css">
 </head>
 <body>
