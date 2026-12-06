@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Fill, Fit and Match: one wide view in a tall panel</title>
+  <defs>
+    <!-- The view: one wide picture of cells, drawn once and placed three times. -->
+    <g id="view">
+      <rect width="240" height="120" fill="#10243a"/>
+      <g fill="#3b82f6" opacity="0.9">
+        <circle cx="22" cy="28" r="13"/><circle cx="58" cy="76" r="15"/><circle cx="96" cy="32" r="12"/>
+        <circle cx="128" cy="86" r="14"/><circle cx="160" cy="40" r="15"/><circle cx="196" cy="84" r="13"/>
+        <circle cx="222" cy="30" r="11"/><circle cx="30" cy="100" r="10"/><circle cx="112" cy="60" r="9"/>
+      </g>
+      <g fill="none" stroke="#a3e635" stroke-width="2.2" opacity="0.85">
+        <path d="M0 55 C40 40 70 70 120 52 S200 30 240 60"/>
+        <path d="M0 95 C50 85 90 110 140 96 S210 80 240 100"/>
+      </g>
+    </g>
+    <clipPath id="tall"><rect width="110" height="170"/></clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="759" height="329" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+
+  <!-- The view itself -->
+  <text x="20" y="34" font-size="15" font-weight="700" fill="#18181b">The view</text>
+  <text x="20" y="54" font-size="12.5" fill="#52525b">wide, as you framed it</text>
+  <use href="#view" transform="translate(20 72) scale(0.55)"/>
+  <text x="20" y="160" font-size="12.5" fill="#52525b">into a tall panel:</text>
+
+  <!-- Fill -->
+  <g transform="translate(220 40)">
+    <text x="55" y="0" font-size="15" font-weight="700" fill="#18181b" text-anchor="middle">Fill</text>
+    <g transform="translate(0 16)">
+      <g clip-path="url(#tall)"><use href="#view" transform="translate(-115 0) scale(1.4167)"/></g>
+      <rect width="110" height="170" fill="none" stroke="#2563eb" stroke-width="2"/>
+    </g>
+    <text x="55" y="210" font-size="12.5" fill="#3f3f46" text-anchor="middle">fills the panel;</text>
+    <text x="55" y="226" font-size="12.5" fill="#3f3f46" text-anchor="middle">the sides are cut</text>
+  </g>
+
+  <!-- Fit -->
+  <g transform="translate(390 40)">
+    <text x="55" y="0" font-size="15" font-weight="700" fill="#18181b" text-anchor="middle">Fit</text>
+    <g transform="translate(0 16)">
+      <rect width="110" height="170" fill="#f4f4f5"/>
+      <use href="#view" transform="translate(0 57.5) scale(0.4583)"/>
+      <rect width="110" height="170" fill="none" stroke="#2563eb" stroke-width="2"/>
+    </g>
+    <text x="55" y="210" font-size="12.5" fill="#3f3f46" text-anchor="middle">all of the view;</text>
+    <text x="55" y="226" font-size="12.5" fill="#3f3f46" text-anchor="middle">padding around it</text>
+  </g>
+
+  <!-- Match -->
+  <g transform="translate(560 40)">
+    <text x="90" y="0" font-size="15" font-weight="700" fill="#18181b" text-anchor="middle">Match</text>
+    <g transform="translate(0 16)">
+      <rect x="35" width="110" height="170" fill="none" stroke="#a1a1aa" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <g transform="translate(0 47.5)">
+        <use href="#view" transform="scale(0.75)"/>
+        <rect width="180" height="90" fill="none" stroke="#2563eb" stroke-width="2"/>
+      </g>
+    </g>
+    <text x="90" y="210" font-size="12.5" fill="#3f3f46" text-anchor="middle">the panel takes the</text>
+    <text x="90" y="226" font-size="12.5" fill="#3f3f46" text-anchor="middle">view's shape; nothing cut</text>
+  </g>
+
+  <text x="380" y="306" font-size="12" fill="#71717a" text-anchor="middle">Blue: the panel. Dashed: the tall place the panel had before Match.</text>
+</svg>

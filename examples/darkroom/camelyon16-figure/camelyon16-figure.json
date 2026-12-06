@@ -1,0 +1,1166 @@
+{
+  "$schema": "https://find-nuclei.github.io/schemas/darkroom/v1.json",
+  "format": "find-nuclei-darkroom",
+  "version": 1,
+  "document": {
+    "schema": "darkroom/v1",
+    "kind": "publication",
+    "title": "CAMELYON16 tumor_091 figure",
+    "page": {
+      "widthMm": 174,
+      "heightMm": 120
+    },
+    "pages": [
+      {
+        "id": "pg_174903b039a34b73",
+        "layoutId": "blank",
+        "panels": [
+          {
+            "id": "pn_d5460befe43a4855",
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "w": 600,
+            "h": 525,
+            "z": 0,
+            "spec": {
+              "recipe": {
+                "schema": "view/v1",
+                "source": {
+                  "kind": "url",
+                  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_091.tif",
+                  "entry": null,
+                  "series": ""
+                },
+                "title": "tumor_091.tif",
+                "where": {
+                  "z": 0,
+                  "t": 0,
+                  "region": {
+                    "x": 7409.325,
+                    "y": 4258.159,
+                    "width": 48781.35,
+                    "height": 42683.681
+                  },
+                  "imageSize": {
+                    "width": 61440,
+                    "height": 53760,
+                    "depth": 1,
+                    "times": 1
+                  },
+                  "projection": null,
+                  "view": null,
+                  "rotation": 0
+                },
+                "look": {
+                  "channels": [
+                    {
+                      "index": 0,
+                      "name": "R",
+                      "color": "#ff0000",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 1,
+                      "name": "G",
+                      "color": "#00ff00",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 2,
+                      "name": "B",
+                      "color": "#0000ff",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    }
+                  ],
+                  "masks": [],
+                  "maskOrder": null,
+                  "display": {
+                    "grayscale": false,
+                    "invert": false,
+                    "icc": true,
+                    "background": "#ffffff"
+                  },
+                  "calibration": {
+                    "pixelSize": {
+                      "x": 0.22631600000000002,
+                      "y": 0.22631600000000002,
+                      "z": null,
+                      "unit": "micrometer"
+                    },
+                    "magnification": null,
+                    "origin": "file"
+                  }
+                },
+                "annotations": {
+                  "show": true,
+                  "assetKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "imageUpdatedAt": "2026-12-04T15:35:52.015Z",
+                  "viewerKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "viewerBase": {
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0": "0e2d1d5fb24c2a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1": "1348f8b9cf83d1",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2": "1890da71d2071f",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3": "00c70e3f306993",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4": "19d6c68c677d5a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5": "1f6e683efe8368",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6": "1b84638289047c"
+                  }
+                },
+                "view3d": null,
+                "lookSetAt": "2026-12-04T15:36:57.132Z"
+              },
+              "inset": null,
+              "marks": [],
+              "sync": null,
+              "frameId": "fr_c5b805bc172345f4",
+              "annotationLabels": "off",
+              "letter": "A",
+              "letterSize": 8
+            },
+            "source": null,
+            "render": {
+              "assetKey": "c2d280f9283fc27d42e1f34b3f553077",
+              "width": 1417,
+              "height": 1240,
+              "renderedAt": "2026-12-04T19:51:10.386Z",
+              "picture": "65ddde7b",
+              "box": {
+                "w": 600,
+                "h": 525
+              },
+              "facts": {
+                "micronsPerPixel": 7.791107979251943,
+                "rgb": true,
+                "ranges": {
+                  "0": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "1": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "2": {
+                    "min": 0,
+                    "max": 255
+                  }
+                }
+              },
+              "brightness": 0.679,
+              "barBrightness": 0.807,
+              "lumaGrid": "b7b7b6b6b1b7b6b6b7b4b6b6b5b5b5b6b5b3b5b6b5b6b7b5b7b7b7b6b6b6b7b6b7b9b8b8b8b8b8b8b9b8b7b8b8b7b7b5b6aaaeb6b8b8b8b9b8b8b9b9b7b8b6b6b7b7b5b8b6b6b7b6b7b5b6b6b6b5b4b1a38e92b0b0b4b6b7b6b7b4b8b6b7b7b7b7b7b7b8b7b6b6b6b6b7b6b6b4b3b2918f685f72a4afb4b6b7b8b7b7b6b7b7b8b7b7b8b9b8b7b7b7b7b7b7b9b2acaf58141d1b1e1e5fadb6b7b7b8b8b8b8b9b9b6b5b8b7b6b5b5b6b5aba6a590766e301c17181a171754899eb3b6b6b7b6b6b6b8b6b6b8b7b7b6b2a79f878e8b71301e1b2326211b141d5b8db4b5b6b7b6b6b7b7b6b6b6b7b6b5a2a58b6a8e78431b1c1f2a191d1f181e1e3786afb4b4b4b7b7b8b6b6b6b5b5b191967f89752d1837351e2a21282b27251c221f81a0b5b6b6b5b6b3b8b6b6b58d91797e8a311f399d8965623b28191f1e24211c2b8fb5b7b7b7b7b7b7b4b48b896d695d2d2019276e90838286232726191e18162936aab6b6b6b7b7b6b1ac8f51887d212a2523359183888b601e281e27251f201d2877b3b6b3b9b8af95a1645a9c531d241b2d3a6a9c8782452c2c2e34291c28302d4fb6b7b8b6b698aa8c788f93451c24252f2a2449291f19282f2b261b1c1f1a1f21a8b5b6b7aeae9d6aab9c9c701c2e374420492b272021212921262428171a1a1f96b6b6b7aca99184a58c9fa03a3d7a5f583921242621282924251b27191c1a2097b6b6b6a69f8d9fa29a93985c288a602e221c2120272a28252c1f1f2125212f8db5b5b7aea2a1a8a1a06c74804e533e1f1d1f222027231f24231c291f25296b75b3b7b69e9e92a0a5946e6f8c3a24202c1c272522212b29332924243436788f7dabb6b6ac8c94a2a076718e5e28302923191c2a273029282d2e281e22317878a6aab6b7a4a0879794957e2f68957a4e221d202636312d2e1e1d25202b3d7d7da3b3b7b6ac8888a6959c3970a6a490885a1a1b2a28242a1f181f1a18213f89a4b0b6b6b7b29aa4989e996a989ab0a19c2e231c1e3625221f1b1e1516184e9ab4b6b7b8b7b5b6a5949c8e648aa3a2a9884a2d1716181f292e291c1f1e1f78b5b6b7b7b7b6b5b6a7979c8d5979a6a49d8d631c13181924462c221e1a247aa9b6b6b6b6b6b8b7b5a6959fa5836aa0a2a0873223181b3f849a5d3f262b7eacb5b6b6b6b4b6b7b6b6b4a49d999a5b8e8798601a1e1d3c938fa1a49f9b9fb2adb6b3b5b3b2b5b6b6b6ae839397963f738570251d365e839d8e9ea5abaca5b6b4b6b5b6b6b6b6b8b8b7b7b68790a285451c322853969998a596adae9eb0b5b6b6b6b5b5b6b6b6b6b6b5b5a195a3a99f94616a8e97a1aeafb2b4b4b3b4b6b6b6b5b4b4b4b5b5b3b7b7b7b7b6aca8b18da09ea3a3abb1b6b6b7b7b7b5b6a1a9b6b6b6b6b5b7b6b6b7b7b7b6b6b6b296a7ada4a5b3b5b7b6b7b7b7b6b5b98a9fb5b5b5b5b6b5b5af"
+            },
+            "data": null
+          },
+          {
+            "id": "pn_5755259a8560458a",
+            "type": "image",
+            "x": 625,
+            "y": 0,
+            "w": 290,
+            "h": 250,
+            "z": 1,
+            "spec": {
+              "recipe": {
+                "schema": "view/v1",
+                "source": {
+                  "kind": "url",
+                  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_091.tif",
+                  "entry": null,
+                  "series": ""
+                },
+                "title": "tumor_091.tif",
+                "where": {
+                  "z": 0,
+                  "t": 0,
+                  "region": {
+                    "x": 30689.857923942716,
+                    "y": 28750.1905099942,
+                    "width": 8008.986277570559,
+                    "height": 6548.823373568506
+                  },
+                  "imageSize": {
+                    "width": 61440,
+                    "height": 53760,
+                    "depth": 1,
+                    "times": 1
+                  },
+                  "projection": null,
+                  "view": null,
+                  "rotation": 0
+                },
+                "look": {
+                  "channels": [
+                    {
+                      "index": 0,
+                      "name": "R",
+                      "color": "#ff0000",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 1,
+                      "name": "G",
+                      "color": "#00ff00",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 2,
+                      "name": "B",
+                      "color": "#0000ff",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    }
+                  ],
+                  "masks": [],
+                  "maskOrder": null,
+                  "display": {
+                    "grayscale": false,
+                    "invert": false,
+                    "icc": true,
+                    "background": "#ffffff"
+                  },
+                  "calibration": {
+                    "pixelSize": {
+                      "x": 0.22631600000000002,
+                      "y": 0.22631600000000002,
+                      "z": null,
+                      "unit": "micrometer"
+                    },
+                    "magnification": null,
+                    "origin": "file"
+                  }
+                },
+                "annotations": {
+                  "show": true,
+                  "assetKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "imageUpdatedAt": "2026-12-04T15:35:52.015Z",
+                  "viewerKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "viewerBase": {
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0": "0e2d1d5fb24c2a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1": "1348f8b9cf83d1",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2": "1890da71d2071f",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3": "00c70e3f306993",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4": "19d6c68c677d5a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5": "1f6e683efe8368",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6": "1b84638289047c"
+                  }
+                },
+                "view3d": null,
+                "lookSetAt": "2026-12-04T15:36:57.132Z"
+              },
+              "inset": {
+                "parentId": "pn_d5460befe43a4855",
+                "color": "#E69F00",
+                "followLook": true
+              },
+              "marks": [],
+              "sync": null,
+              "insetFrame": true,
+              "annotationLabels": "off",
+              "letter": "B",
+              "letterSize": 8
+            },
+            "source": null,
+            "render": {
+              "assetKey": "d4d73de274e390ca8eed814f4140677d",
+              "width": 685,
+              "height": 591,
+              "renderedAt": "2026-12-04T19:51:16.041Z",
+              "picture": "8f0190a7",
+              "box": {
+                "w": 290,
+                "h": 250
+              },
+              "facts": {
+                "micronsPerPixel": 2.5098395216212186,
+                "rgb": true,
+                "ranges": {
+                  "0": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "1": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "2": {
+                    "min": 0,
+                    "max": 255
+                  }
+                }
+              },
+              "brightness": 0.401,
+              "barBrightness": 0.393,
+              "lumaGrid": "1d273724212036201a1f202d382d2128222b1f161f2f30202b242e2835292f35262324362f352e1a242d2c2928201c282e2819272a33241e2938433b2c2b2a3d2028212b1d201c34272b312e1e2720202d2c2f2a2728332428373d24302e2027242427242039363137301c2525232e373d33492b323830232c283b2335363229312d2b272038303329333220222a363028392e37353d24222b2d382e2f3c322d163428202b2624252e272732263633363f3730382a22202a2d352f362b362e3b241b292a1a33202f25272a1d2f26322d313432273533293b212b2a313b372823211f242f3128222b28342b25322c32343d2e2c3d3c363d3c2f24443630202d242125211d30352b29302120292a29323a2c392c423b3741373f334133232f272d211e1a252d2a2332252a2a2d373933312e2f3e4c2c2e2b223f2c4034371730351c272127241e29382a2026353d2b3a33332f3b383929342c2d3c3b1e331a1d32231d262a3031262a2a32262d4e362b3335382c3d2a2b2f2d2c31282a2123221f24211e2a252b2f273033282b3b30414a29352f3138352e2e3225302b251e1a2a222121242026373a242d3335463c252e282c3d33333333292b242a2e232d213319291c232833242d2d322b33322f2a2b3534343e3c4b3446372c2731293e1f271d1b2523422a3626392b31292d2a2d2c323b35342e312c3539322927294330281d1e1f24212c28352e362b2d3538323e4f323435343c3f3d3531373625251f24231d1f231b27322e292f2c2d2a343831342e3334322c2e2b2729352d322b17242c1a20232c31363529303434363623363e363249303528343c332b3a2e3727152024172028282f413a2b3c2f2e38422c3b333826313b3536372e301a242a242023291e1d212b393831272b2a2e2e3b3035332938352a23314a2f211d202e29282617252329282c312d262c252c2f352e2e302c31413238382d2e1d381f32271d202025132122302c3337322a32272d293f4738423e2f322d2f28372b322728262b251d19251e23202a3a3331342a363031322a2234332f2d362f291e222a1f211e22291823282d2628283f2e37342d2736334125312d374535342c28232432152c1e1d1c1f1e24202a26392b2c2f332e393c3428302f1e22202e2a33222c2a2125151828171f16201f3e261c3133292b272b3037322228203d322a2232302c28173a24161523231a20172e272d2b282f314449362c1e2225382722292d2c1c24231a1e181c17172d1c203a202a353036262b392b38151621222624362a28332117161c1c1e1b1c1d211e25252e2d2d221c292c2639252e1c282e19232a312d37191c1c1e1b20151f1a201b31222f251f1b4f4234392438272a222f231b2f284615171d1c1d131c2a1d221e1719241921393e334133282b19322b22312f243039"
+            },
+            "data": null
+          },
+          {
+            "id": "pn_1a864018cbf14d52",
+            "type": "image",
+            "x": 625,
+            "y": 275,
+            "w": 290,
+            "h": 250,
+            "z": 2,
+            "spec": {
+              "recipe": {
+                "schema": "view/v1",
+                "source": {
+                  "kind": "url",
+                  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_091.tif",
+                  "entry": null,
+                  "series": ""
+                },
+                "title": "tumor_091.tif",
+                "where": {
+                  "z": 0,
+                  "t": 0,
+                  "region": {
+                    "x": 34091.14954637093,
+                    "y": 31330.398568348948,
+                    "width": 1599.2017932338786,
+                    "height": 1388.3351347251155
+                  },
+                  "imageSize": {
+                    "width": 61440,
+                    "height": 53760,
+                    "depth": 1,
+                    "times": 1
+                  },
+                  "projection": null,
+                  "view": null,
+                  "rotation": 0
+                },
+                "look": {
+                  "channels": [
+                    {
+                      "index": 0,
+                      "name": "R",
+                      "color": "#ff0000",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 1,
+                      "name": "G",
+                      "color": "#00ff00",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 2,
+                      "name": "B",
+                      "color": "#0000ff",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    }
+                  ],
+                  "masks": [],
+                  "maskOrder": null,
+                  "display": {
+                    "grayscale": false,
+                    "invert": false,
+                    "icc": true,
+                    "background": "#ffffff"
+                  },
+                  "calibration": {
+                    "pixelSize": {
+                      "x": 0.22631600000000002,
+                      "y": 0.22631600000000002,
+                      "z": null,
+                      "unit": "micrometer"
+                    },
+                    "magnification": null,
+                    "origin": "file"
+                  }
+                },
+                "annotations": {
+                  "show": true,
+                  "assetKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "imageUpdatedAt": "2026-12-04T15:35:52.015Z",
+                  "viewerKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "viewerBase": {
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0": "0e2d1d5fb24c2a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1": "1348f8b9cf83d1",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2": "1890da71d2071f",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3": "00c70e3f306993",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4": "19d6c68c677d5a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5": "1f6e683efe8368",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6": "1b84638289047c"
+                  }
+                },
+                "view3d": null,
+                "lookSetAt": "2026-12-04T15:36:57.132Z"
+              },
+              "inset": {
+                "parentId": "pn_5755259a8560458a",
+                "color": "#56B4E9",
+                "followLook": true
+              },
+              "marks": [],
+              "sync": null,
+              "insetFrame": true,
+              "annotationLabels": "off",
+              "letter": "C",
+              "letterSize": 8
+            },
+            "source": null,
+            "render": {
+              "assetKey": "72f37b43cc8f1db5c6c50c54f73d55e4",
+              "width": 680,
+              "height": 591,
+              "renderedAt": "2026-12-04T19:51:17.639Z",
+              "picture": "17b6f022",
+              "box": {
+                "w": 290,
+                "h": 250
+              },
+              "facts": {
+                "micronsPerPixel": 0.5322425779963508,
+                "rgb": true,
+                "ranges": {
+                  "0": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "1": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "2": {
+                    "min": 0,
+                    "max": 255
+                  }
+                }
+              },
+              "brightness": 0.454,
+              "barBrightness": 0.465,
+              "lumaGrid": "3178546669438575242d403536193332221d4f3a323739362e29291b4231312f433e2663451d3a3e56422e330d3a2f242c37372f343d3b352240332c21302c2e4e342032334b352e31283c2e4430261b3024262d262b2e402f45242f363c34304528402b50573032273133322f39281a2723292626384c4736452229324f3325363342432728252823283f4037392625242e356e493e403f35243c272f31378450474a273c1f25232b2e453c2b34342725293e6d2d453b3972803b43392f373e2f3f3b2632352e324437282f24232621342e2d262d353e37453e2e404e3f303232392a30554b2b323b1b1e2c2d282a53313b2e4239363937493146433a252d354033183e33272a331d2c3f303a294c38304c343c3528354d343a2a354a304f2f382b2b2e31342d222065373743732b2d362f4a3b48203f333429354938313b4138383f233c425116505b203544714f38402e4045413e3637312c555a31232041502e261c3741485f5d1d2b30372d22284132403a322b57263825664e413c35295950253d353c43544a1c261e251f182f532b2f31393b2127252927343d27352d3834282f4d53482b201e282a1f162a35352b2939454930284d554637411e564e272a29372b383b35253a253b2f2633252c3532623f3a2c337e5428383a33322d3d3638372e2d262f3e4b2337432e2c2a32392d3b302c47383638342c2e2b34281e24322e2c3430302634418f884027258874304431213c382d254b45342d3c37342024383c32254f2d2a4450373394404e3c2a1f413ca42b3530282e2f395b343b4a3656262a67a95c3b474553395c54303f2c273f3055343a4737393f3e3a222c5f66382e2c3282584c4d4a572b313d4a372a523333342335372e374a4140382c31412e292f412c243729264a44432e363d323367482f55332624323834392c2d323a2e382d2e26332531282a312332402f2a3234333339361e192227332f2b28333636302f2c3d3d2c2a2b353b35543e27383732393539314024421f32342f313f3764572b2b3b4e38353a4025392c32232134322c4533401e2839322321353d352149843538352a34352f27384e3c2f4027273b442f2e28424533333a26395333243e23383b2e412922282d3452432f3631302f382e2f2e2b3a5144292933394a233a281f2e402e281e383333302f364528172c262f3536385c61502e292e2a281f2a3b40313f23332c29263b2d4c2f523422322e335b34433334282a3434432a2c543a24285e4c2c392d2f3c4c80284929293a33395526326aa2533c4f3126302832262f3b614b2e27352b2b525e2139343d2b322a402b28848c2826373a323832292a3c2b39262c2e3c37303a28302f365b3330302f2b4535413729322f2b382f8549324c6f3031334153312c3d3f7b423f1f274c4f2f4320471f212b39"
+            },
+            "data": null
+          },
+          {
+            "id": "pn_c6e0378bd3d74d57",
+            "type": "key",
+            "x": 0,
+            "y": 535,
+            "w": 327.29,
+            "h": 22.23,
+            "z": 3,
+            "spec": {
+              "items": [
+                {
+                  "ref": null,
+                  "name": "Metastasis, as annotated",
+                  "color": "#FF0000"
+                },
+                {
+                  "ref": null,
+                  "name": "Excluded from a metastasis",
+                  "color": "#00FF00"
+                }
+              ],
+              "all": false,
+              "direction": "row",
+              "swatch": "line",
+              "sizePt": 6,
+              "source": null,
+              "bar": null,
+              "placed": {
+                "x": 0,
+                "y": 535,
+                "under": "pn_d5460befe43a4855"
+              }
+            },
+            "source": null,
+            "render": null,
+            "data": null
+          }
+        ],
+        "format": {
+          "widthMm": 183,
+          "heightMm": 112
+        },
+        "grownFromMm": 105,
+        "legend": "Breast cancer metastases in a sentinel lymph node. H&E-stained section, slide tumor_091 of CAMELYON16. (A) The whole section. Red outlines: the six tumour regions the CAMELYON16 annotators drew, 2.47 mm² in all. Green: one region they excluded from a tumour region. (B) The largest metastasis, 1.02 mm², in the orange box in A. (C) Tumour cells in the centre of B, in the blue box in B. The blue box in A, labelled 2A, is enlarged in Figure 2A. Scale bars: 1 mm (A), 500 µm (B) and 100 µm (C), from the slide's pixel size of 0.2263 µm. Data: CAMELYON16 data set by the Computational Pathology Group, Radboud University Medical Center; Ehteshami Bejnordi et al., JAMA 2017;318(22):2199-2210. CC0."
+      },
+      {
+        "id": "pg_11ce8da4ed124d2b",
+        "layoutId": "one",
+        "panels": [
+          {
+            "id": "pn_f3cac6c400f948dc",
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "w": 445,
+            "h": 525,
+            "z": 0,
+            "spec": {
+              "recipe": {
+                "schema": "view/v1",
+                "source": {
+                  "kind": "url",
+                  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_091.tif",
+                  "entry": null,
+                  "series": ""
+                },
+                "title": "tumor_091.tif",
+                "where": {
+                  "z": 0,
+                  "t": 0,
+                  "region": {
+                    "x": 44695.553,
+                    "y": 28478.383,
+                    "width": 4718.894,
+                    "height": 5567.235
+                  },
+                  "imageSize": {
+                    "width": 61440,
+                    "height": 53760,
+                    "depth": 1,
+                    "times": 1
+                  },
+                  "projection": null,
+                  "view": null,
+                  "rotation": 0
+                },
+                "look": {
+                  "channels": [
+                    {
+                      "index": 0,
+                      "name": "R",
+                      "color": "#ff0000",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 1,
+                      "name": "G",
+                      "color": "#00ff00",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 2,
+                      "name": "B",
+                      "color": "#0000ff",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    }
+                  ],
+                  "masks": [],
+                  "maskOrder": null,
+                  "display": {
+                    "grayscale": false,
+                    "invert": false,
+                    "icc": true,
+                    "background": "#ffffff"
+                  },
+                  "calibration": {
+                    "pixelSize": {
+                      "x": 0.22631600000000002,
+                      "y": 0.22631600000000002,
+                      "z": null,
+                      "unit": "micrometer"
+                    },
+                    "magnification": null,
+                    "origin": "file"
+                  }
+                },
+                "annotations": {
+                  "show": true,
+                  "assetKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "imageUpdatedAt": "2026-12-04T15:35:52.015Z",
+                  "viewerKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "viewerBase": {
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0": "0e2d1d5fb24c2a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1": "1348f8b9cf83d1",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2": "1890da71d2071f",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3": "00c70e3f306993",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4": "19d6c68c677d5a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5": "1f6e683efe8368",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6": "1b84638289047c"
+                  }
+                },
+                "view3d": null,
+                "lookSetAt": "2026-12-04T15:36:57.132Z"
+              },
+              "inset": {
+                "parentId": "pn_d5460befe43a4855",
+                "color": "#56B4E9",
+                "followLook": true
+              },
+              "marks": [],
+              "sync": null,
+              "insetFrame": true,
+              "letterSize": 8,
+              "annotationLabels": "off",
+              "letter": "A"
+            },
+            "source": null,
+            "render": {
+              "assetKey": "22fe3ef196b562c39bd25dacd91bece4",
+              "width": 1051,
+              "height": 1240,
+              "renderedAt": "2026-12-04T19:53:07.112Z",
+              "picture": "d089d6ff",
+              "box": {
+                "w": 445,
+                "h": 525
+              },
+              "facts": {
+                "micronsPerPixel": 1.0161381679391057,
+                "rgb": true,
+                "ranges": {
+                  "0": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "1": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "2": {
+                    "min": 0,
+                    "max": 255
+                  }
+                }
+              },
+              "brightness": 0.477,
+              "barBrightness": 0.655,
+              "lumaGrid": "2c272d2e293f2f383146391f38221c292f36343021361d342c59a3a08daea5a422253e3855384c443e393022202133212f16272c292237332a3f967fa2acb3ac233431382e3e3432202d2827282332292d3a2d2c2948323c3b2f389aa9988aa334382a192f242434242e332c28253b2f28363035403c362c2f336b84ada99ab32b211f2522212a2b232b2920312243341d284534333443402d232e6297b29f9f2117132f381c242a292a20263438312a243a2e3b40433f3a2d39334770a6a4ac1a1f2c2420262723201c1d1c2033312f3433314845403f3d354e473b70a78899512e272522262734243224312f37382e2f31292d34323b354238573d44a575844131272e3c3d272920321f2a38302d302c39412b3d3935322d402d52689160ac3426232a3e2c2938203c3e405a30294a3c3b37423b30313b3a3a2730495b8d9d1923262d2c262a2431333a402f373128334d353941343b463a3d3b37458ca1aa1e1a1a2b2a1f1f2a2c323a27293838302e2f2f2e3c282a3a3a3636374d629d97172c26272b202531272a3232383d3033313a2b37403039363c402f3f7b616d94272923272c2a291e363f3d3d3b2d2a2b2b343237323439404e52375c90687c9b311b161f2d3f2f312f292b41312d3a31302e2d3d2f2c483e2f3c3f99a085b1a72a1e221d3236312a27322d32232f312225283535333a3937353e47849e9b8d9b1d30231a243032212a402b342e3b312d383e2d3e393941323333528ca89ba69d231f1e262c2339263331393b333c2e2f303c273349422b30353aa2a0a890a8a82026271d322f3834383234292e382c3b3b422f37423c2a5b72818daa9793b38e0e23241e2b5a3b28302f2e3b35393a272535473c3e402c2f5370a79f676ea88c2e3118222b302f2924312a373b25382c3e36302c3d382e497f626a663f7ea5a11b2d1d28233f37333326233033342b2d313f41335144346aa89d55305baba5871424222022201e21333b313133242d3031253532353c42316fae7e34a09bad9a192427172f2a292338362b302b212f2f252d352a3935454a42a2a261afad8c8f282a271e1a27292727221722362a27313b33241d392f264468b2a87facb190a6273a251f18262923251c1d1b252a2f1d39232f1d20423040489ea89aaf9691a028172a1e2b1d171c201f29240f1a323936201b2822364a3d609e79a89e90a2ad21221e1121211719252c251f1f171839345029281d40623cac908dab9c9aabaa1c1516231c2520192d221e291b1b252c1d2926302b372c427e839dad7f9ba3a52023202413151d1b192d1d1322201f29172c1e362e3d2a3e7796a1868098b28b1719191c181d22163b2d1b1f1d282427241f241b2d2a35908b90af9498a09d9a151e161a1e0f20242b202320201f1e20272e372f22483297a4a4a9959d99869a"
+            },
+            "data": null
+          },
+          {
+            "id": "pn_38b6600e18034b7b",
+            "type": "image",
+            "x": 470,
+            "y": 0,
+            "w": 445,
+            "h": 525,
+            "z": 1,
+            "spec": {
+              "recipe": {
+                "schema": "view/v1",
+                "source": {
+                  "kind": "url",
+                  "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_091.tif",
+                  "entry": null,
+                  "series": ""
+                },
+                "title": "tumor_091.tif",
+                "where": {
+                  "z": 0,
+                  "t": 0,
+                  "region": {
+                    "x": 46976.109,
+                    "y": 32313.17,
+                    "width": 1061.782,
+                    "height": 1252.664
+                  },
+                  "imageSize": {
+                    "width": 61440,
+                    "height": 53760,
+                    "depth": 1,
+                    "times": 1
+                  },
+                  "projection": null,
+                  "view": null,
+                  "rotation": 0
+                },
+                "look": {
+                  "channels": [
+                    {
+                      "index": 0,
+                      "name": "R",
+                      "color": "#ff0000",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 1,
+                      "name": "G",
+                      "color": "#00ff00",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    },
+                    {
+                      "index": 2,
+                      "name": "B",
+                      "color": "#0000ff",
+                      "start": 0,
+                      "end": 255,
+                      "active": true,
+                      "invert": false,
+                      "gamma": 1
+                    }
+                  ],
+                  "masks": [],
+                  "maskOrder": null,
+                  "display": {
+                    "grayscale": false,
+                    "invert": false,
+                    "icc": true,
+                    "background": "#ffffff"
+                  },
+                  "calibration": {
+                    "pixelSize": {
+                      "x": 0.22631600000000002,
+                      "y": 0.22631600000000002,
+                      "z": null,
+                      "unit": "micrometer"
+                    },
+                    "magnification": null,
+                    "origin": "file"
+                  }
+                },
+                "annotations": {
+                  "show": true,
+                  "assetKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "imageUpdatedAt": "2026-12-04T15:35:52.015Z",
+                  "viewerKey": "c31ad636e58a958fe3931f8595ad3a74",
+                  "viewerBase": {
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0": "0e2d1d5fb24c2a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1": "1348f8b9cf83d1",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2": "1890da71d2071f",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3": "00c70e3f306993",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4": "19d6c68c677d5a",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5": "1f6e683efe8368",
+                    "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6": "1b84638289047c"
+                  }
+                },
+                "view3d": null,
+                "lookSetAt": "2026-12-04T15:36:57.132Z"
+              },
+              "inset": {
+                "parentId": "pn_f3cac6c400f948dc",
+                "color": "#E69F00",
+                "followLook": true
+              },
+              "marks": [],
+              "sync": null,
+              "insetFrame": true,
+              "letterSize": 8,
+              "annotationLabels": "off",
+              "letter": "B"
+            },
+            "source": null,
+            "render": {
+              "assetKey": "7847c565364d8503a7084747f48b12a5",
+              "width": 1051,
+              "height": 1240,
+              "renderedAt": "2026-12-04T19:53:31.539Z",
+              "picture": "0236a90e",
+              "box": {
+                "w": 445,
+                "h": 525
+              },
+              "facts": {
+                "micronsPerPixel": 0.22863773083920075,
+                "rgb": true,
+                "ranges": {
+                  "0": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "1": {
+                    "min": 0,
+                    "max": 255
+                  },
+                  "2": {
+                    "min": 0,
+                    "max": 255
+                  }
+                }
+              },
+              "brightness": 0.432,
+              "barBrightness": 0.46,
+              "lumaGrid": "1c2f292f3a382d3e3a4c25263e4037332f3a1d1f1b2629292439323c36365d2f302a221c454142421b2b273621492937373b292b491d273b3b322c34578f4f38282234252a1b312822311e243836272b333037242248414f54302c40494b44342d2c1f252c39262f2f272429312e1b3b393438292d333b2a3b5c5b3037442e3223381c3531322b362b21221e243a31373f52482646354c31454a342348224c7f32281a192e29293338212c2c3756554531222c2b37392f333a383e27384857702f231f2f3623313048311c39553d382c2522243b304d33343e352c433d313d4d383c2d2d2e28323f463430272e20222528252248244b4f252e2d42284337312337362f3d37524728303339212b1f253b121c244b3d38594927414a424e36222a292c2b2b3b56332c3d2d2a15304a1823282c162f311e354a3637323d38201f242d24362f342f35393048351a2a223a1d2b291f171d3d3433274233222d3f392b3530422e362432432f3a1f191a2f262a181916181c263d432a3a405d7c662621303230544531504a2026151e1b181e2021211c17222a4541393529473e3927322f2b26373739433034181c4c160f2c1827121b241b2228574a4c3130374540362d491f383b35453419141b6420221324391a3325332c181c333950234a53473928272c2f2c392c221a111137191b1940201d23201a1927164829453a323b5a2b2d1a2a48304e461c3719213a222e2c2c1a22291c2d1e1713462d2d25462d3e281e29313136312a1f1e0e242a22331c1d312634221b232545874b3b292e36383e1f1f2d4f502c332f193024221a1e201a1b191c2d0f1a18264735382d272f2b4e342e16474949313120211d212a23302825221828311a2219335f3b382e4a463d333c2324484a353a21242d261e222229172123201d1d3a2a4358342a484e2f3f26292325435a3233243c1f15181e141021161737362530102c41353f3d543e4c372f312f3942302a2956252a3b2b1e201d1b171a4c21142c533a27442d3b285a2e5c723d3a2a3b36392a3e344551403849341f20181f141b414b305e512c365a4786632d6c2f2b5a7a74292d24523432422b3d301c16192e3d573a7a8035467d2c2c41423f2f28949a9a3c212f2e32312c2f2e23121e36252e32273a342655702f2e4e423a263082a19f424a5c24231f3b523a2733323d2a1e2226291a292842262b1c322f3a302d3a262c625733222829362f32373e222c314c33363a473122361425302134332521512c3c31322c212d2c2538272a28186c8c3644304b2d3b2d342620251c3c24262735642d2c2518151728413c22262e383151373d3425352526273328221f14332d31341b201d371d4139394a474930291d272927225e372c46381c22251a26201c1c182a1b22231d362d61463142443d2b2725243b4531"
+            },
+            "data": null
+          },
+          {
+            "id": "pn_e990bafb0647471f",
+            "type": "key",
+            "x": 0,
+            "y": 535,
+            "w": 327.29,
+            "h": 22.23,
+            "z": 2,
+            "spec": {
+              "items": [
+                {
+                  "ref": null,
+                  "name": "Metastasis, as annotated",
+                  "color": "#FF0000"
+                },
+                {
+                  "ref": null,
+                  "name": "Excluded from a metastasis",
+                  "color": "#00FF00"
+                }
+              ],
+              "all": false,
+              "direction": "row",
+              "swatch": "line",
+              "sizePt": 6,
+              "source": null,
+              "bar": null,
+              "placed": {
+                "x": 0,
+                "y": 535,
+                "under": "pn_cf2c6f0be0e6474f"
+              }
+            },
+            "source": null,
+            "render": null,
+            "data": null
+          }
+        ],
+        "format": {
+          "widthMm": 183,
+          "heightMm": 112
+        },
+        "grownFromMm": 105,
+        "legend": "A metastasis with a region the annotators excluded. Same section as Figure 1, slide tumor_091 of CAMELYON16. (A) The metastasis that holds the green outline in Figure 1A, enlarged from the blue box labelled 2A there, 0.54 mm² inside its red outline. Green: a region of 0.016 mm² cut out of that outline. The CAMELYON16 data set describes such regions as non-tumour areas cut out of a tumour annotation. (B) The excluded region at high magnification, in the orange box in A. Scale bars: 200 µm (A) and 50 µm (B), from the slide's pixel size of 0.2263 µm. Data: CAMELYON16 data set by the Computational Pathology Group, Radboud University Medical Center; Ehteshami Bejnordi et al., JAMA 2017;318(22):2199-2210. CC0."
+      }
+    ],
+    "strip": [
+      {
+        "id": "fr_c5b805bc172345f4",
+        "recipe": {
+          "schema": "view/v1",
+          "source": {
+            "kind": "url",
+            "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_091.tif",
+            "entry": null,
+            "series": ""
+          },
+          "title": "tumor_091.tif",
+          "where": {
+            "z": 0,
+            "t": 0,
+            "region": {
+              "x": 1740.270353966691,
+              "y": 3253.029921413832,
+              "width": 58773.07879332427,
+              "height": 46708.07709895361
+            },
+            "imageSize": {
+              "width": 61440,
+              "height": 53760,
+              "depth": 1,
+              "times": 1
+            },
+            "projection": null,
+            "view": null,
+            "rotation": 0
+          },
+          "look": {
+            "channels": [
+              {
+                "index": 0,
+                "name": "R",
+                "color": "#ff0000",
+                "start": 0,
+                "end": 255,
+                "active": true,
+                "invert": false,
+                "gamma": 1
+              },
+              {
+                "index": 1,
+                "name": "G",
+                "color": "#00ff00",
+                "start": 0,
+                "end": 255,
+                "active": true,
+                "invert": false,
+                "gamma": 1
+              },
+              {
+                "index": 2,
+                "name": "B",
+                "color": "#0000ff",
+                "start": 0,
+                "end": 255,
+                "active": true,
+                "invert": false,
+                "gamma": 1
+              }
+            ],
+            "masks": [],
+            "maskOrder": null,
+            "display": {
+              "grayscale": false,
+              "invert": false,
+              "icc": true,
+              "background": "#ffffff"
+            },
+            "calibration": {
+              "pixelSize": {
+                "x": 0.22631600000000002,
+                "y": 0.22631600000000002,
+                "z": null,
+                "unit": "micrometer"
+              },
+              "magnification": null,
+              "origin": "file"
+            }
+          },
+          "annotations": {
+            "show": true,
+            "assetKey": "c31ad636e58a958fe3931f8595ad3a74",
+            "imageUpdatedAt": "2026-12-04T15:35:52.015Z",
+            "viewerKey": "c31ad636e58a958fe3931f8595ad3a74",
+            "viewerBase": {
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0": "0e2d1d5fb24c2a",
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1": "1348f8b9cf83d1",
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2": "1890da71d2071f",
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3": "00c70e3f306993",
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4": "19d6c68c677d5a",
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5": "1f6e683efe8368",
+              "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6": "1b84638289047c"
+            }
+          },
+          "view3d": null,
+          "lookSetAt": "2026-12-04T15:36:57.132Z"
+        },
+        "thumbnailKey": "3052274a00c1e4fd52e3c56941dd0d38",
+        "addedAt": "2026-12-04T15:36:57.145Z"
+      }
+    ],
+    "journal": "nature"
+  },
+  "annotations": {
+    "c31ad636e58a958fe3931f8595ad3a74": "{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[36483.8008,36816.1992],[36404,36816.1992],[36335.1992,36784.6992],[36350.1016,36710.3984],[36285.1016,36662.1016],[36192.3008,36634.1992],[36121.6992,36608.1992],[36058.5,36567.3984],[36015.8008,36506.1016],[36023.3008,36431.8008],[36093.8008,36405.8008],[36168.1016,36415.1016],[36244.1992,36420.6992],[36318.5,36431.8008],[36392.8008,36430],[36469,36439.1992],[36541.3984,36417],[36617.5,36417],[36691.8008,36428.1016],[36766.1016,36437.3984],[36840.3984,36435.5],[36883.1016,36374.1992],[36955.5,36355.6992],[36966.6016,36303.6992],[36948.1016,36283.1992],[36918.3984,36285.1016],[36879.3984,36220.1016],[36868.1992,36145.8008],[36838.5,36041.8008],[36808.8008,35971.3008],[36775.3984,35902.5],[36799.5,35828.3008],[36866.3984,35789.3008],[36944.3984,35783.6992],[37018.6016,35776.3008],[37092.8984,35781.8008],[37159.8008,35815.3008],[37228.5,35846.8008],[37302.8008,35841.3008],[37362.1992,35794.8008],[37430.8984,35763.3008],[37503.3008,35739.1016],[37579.5,35733.6016],[37653.8008,35724.3008],[37729.8984,35731.6992],[37798.6016,35763.3008],[37815.3008,35835.6992],[37850.6016,35902.5],[37845,35950.8008],[37859.8984,36025.1016],[37858,36099.3984],[37919.3008,36144],[37991.6992,36127.3008],[38056.6992,36090.1016],[38131,36084.5],[38199.6992,36118],[38253.6016,36173.6992],[38262.8984,36205.3008],[38316.6992,36149.5],[38350.1992,36119.8008],[38426.3008,36097.5],[38500.6016,36092],[38574.8984,36093.8008],[38649.1016,36099.3984],[38691.8984,36097.5],[38716,36025.1016],[38727.1016,36006.5],[38662.1016,35967.5],[38638,35923],[38563.6992,35919.3008],[38528.3984,35898.8008],[38478.3008,35843.1016],[38400.3008,35843.1016],[38327.8984,35820.8008],[38303.6992,35750.3008],[38301.8984,35676],[38372.3984,35651.8008],[38409.6016,35659.3008],[38381.6992,35588.6992],[38303.6992,35575.6992],[38229.3984,35590.6016],[38158.8984,35564.6016],[38125.3984,35497.6992],[38127.3008,35421.6016],[38151.3984,35349.1016],[38157,35341.6992],[38186.6992,35271.1016],[38236.8984,35213.6016],[38249.8984,35195],[38194.1992,35143],[38158.8984,35076.1992],[38142.1992,35003.6992],[38145.8984,34923.8984],[38175.6016,34855.1992],[38209,34788.3008],[38272.1992,34747.5],[38346.3984,34736.3008],[38422.6016,34758.6016],[38498.6992,34762.3008],[38569.3008,34788.3008],[38641.6992,34810.6016],[38714.1016,34793.8984],[38781,34751.1992],[38849.6992,34719.6016],[38944.3984,34656.5],[39018.6992,34645.3008],[39078.1016,34598.8984],[39139.3984,34556.1992],[39182.1016,34494.8984],[39239.6992,34457.8008],[39297.3008,34409.5],[39332.5,34340.8008],[39397.5,34303.6016],[39475.5,34305.5],[39540.5,34346.3008],[39607.3984,34379.8008],[39672.3984,34424.3008],[39726.1992,34478.1992],[39739.1992,34533.8984],[39774.5,34569.1992],[39796.8008,34598.8984],[39765.1992,34667.6016],[39718.8008,34714],[39750.3984,34784.6016],[39780.1016,34853.3008],[39811.6992,34886.6992],[39815.3984,34812.5],[39869.1992,34756.6992],[39943.5,34749.3008],[40021.5,34758.6016],[40093.8984,34779],[40166.3984,34806.8984],[40227.6016,34849.6016],[40288.8984,34894.1992],[40337.1992,34959.1992],[40378.1016,35022.3008],[40366.8984,35096.6016],[40352.1016,35172.6992],[40344.6016,35213.6016],[40418.8984,35206.1992],[40476.5,35254.3984],[40493.1992,35326.8984],[40461.6016,35395.6016],[40415.1992,35455],[40396.6016,35527.3984],[40396.6016,35533],[40457.8984,35490.3008],[40487.6016,35475.3984],[40493.1992,35549.6992],[40515.5,35622.1016],[40569.3008,35674.1016],[40569.3008,35674.1016],[40550.8008,35601.6992],[40532.1992,35529.3008],[40530.3008,35455],[40545.1992,35380.6992],[40595.3008,35325],[40658.5,35284.1016],[40719.8008,35326.8984],[40740.1992,35399.3008],[40769.8984,35471.6992],[40820,35531.1016],[40890.6016,35557.1016],[40964.8984,35555.3008],[41002,35620.3008],[41007.6016,35694.6016],[41031.8008,35765.1016],[41093,35813.3984],[41126.5,35843.1016],[41198.8984,35861.6992],[41273.1992,35878.3984],[41349.3008,35891.3984],[41425.3984,35891.3984],[41499.6992,35897],[41518.3008,35908.1016],[41529.3984,35936],[41527.6016,35952.6992],[41496,35971.3008],[41421.6992,35976.8008],[41345.6016,35965.6992],[41269.5,35958.3008],[41200.6992,35954.5],[41200.6992,35969.3984],[41243.5,36030.6992],[41260.1992,36084.5],[41260.1992,36142.1016],[41239.6992,36166.3008],[41208.1992,36235],[41169.1992,36333.3984],[41135.6992,36400.1992],[41146.8984,36439.1992],[41221.1992,36448.5],[41295.5,36452.1992],[41356.6992,36500.5],[41414.3008,36548.8008],[41457,36611.8984],[41479.3008,36684.3984],[41497.8984,36756.8008],[41527.6016,36827.3984],[41538.6992,36901.6016],[41523.8984,36975.8984],[41503.3984,37048.3984],[41523.8984,37053.8984],[41572.1992,37113.3984],[41605.6016,37180.1992],[41620.3984,37258.1992],[41650.1992,37330.6016],[41661.3008,37360.3008],[41694.6992,37334.3008],[41774.6016,37349.1992],[41832.1016,37397.5],[41880.3984,37455.1016],[41899,37527.5],[41915.6992,37611],[41880.3984,37694.6016],[41843.3008,37759.6016],[41769,37757.8008],[41711.3984,37709.5],[41639,37741],[41603.6992,37807.8984],[41585.1992,37880.3008],[41613,37950.8984],[41627.8984,38028.8984],[41601.8984,38110.6016],[41587,38184.8984],[41627.8984,38249.8984],[41692.8984,38290.6992],[41713.3008,38363.1992],[41730,38435.6016],[41718.8984,38509.8984],[41683.6016,38576.6992],[41626,38625],[41549.8984,38641.6992],[41477.3984,38660.3008],[41401.3008,38660.3008],[41315.8984,38645.3984],[41239.6992,38638],[41176.6016,38597.1016],[41122.6992,38539.6016],[41065.1992,38491.3008],[40985.3008,38487.6016],[40909.1992,38470.8984],[40844.1992,38431.8984],[40784.8008,38383.6016],[40708.6016,38374.3008],[40660.3008,38344.6016],[40586.1016,38335.3008],[40511.8008,38339],[40441.1992,38363.1992],[40376.1992,38400.3008],[40378.1016,38474.6016],[40339.1016,38541.3984],[40266.6016,38563.6992],[40194.1992,38547],[40136.6016,38498.6992],[40119.8984,38426.3008],[40175.6016,38372.3984],[40249.8984,38368.6992],[40324.1992,38381.6992],[40359.5,38370.6016],[40285.1992,38353.8984],[40209.1016,38348.3008],[40119.8984,38322.3008],[40045.6992,38329.6992],[39971.3984,38337.1992],[39917.5,38389.1992],[39846.8984,38417],[39813.5,38413.3008],[39828.3984,38470.8984],[39872.8984,38491.3008],[39824.6992,38550.6992],[39748.5,38565.6016],[39681.6992,38532.1016],[39635.1992,38502.3984],[39700.1992,38465.3008],[39774.5,38467.1016],[39807.8984,38467.1016],[39794.8984,38411.3984],[39796.8008,38411.3984],[39722.5,38415.1992],[39648.1992,38407.6992],[39574,38396.6016],[39501.5,38378],[39429.1016,38352],[39362.3008,38316.6992],[39295.3984,38283.3008],[39236,38233.1992],[39172.8008,38192.3008],[39107.8008,38151.3984],[39044.6992,38110.6016],[38979.6992,38071.6016],[38924,38021.5],[38853.3984,37997.3008],[38777.3008,37989.8984],[38697.3984,37978.6992],[38623.1016,37958.3008],[38554.3984,37926.6992],[38482,37900.6992],[38413.3008,37863.6016],[38350.1992,37820.8984],[38281.3984,37787.5],[38242.3984,37763.3008],[38170,37746.6016],[38106.8984,37705.8008],[38082.6992,37633.3008],[38036.3008,37557.1992],[37986.1992,37499.6016],[37913.6992,37475.5],[37841.3008,37456.8984],[37770.8008,37425.3008],[37718.8008,37369.6016],[37677.8984,37306.5],[37638.8984,37239.6016],[37607.3008,37208.1016],[37590.6016,37135.6016],[37579.5,37061.3984],[37542.3008,36994.5],[37490.3008,36935.1016],[37410.5,36916.5],[37336.1992,36918.3984],[37261.8984,36927.6016],[37187.6016,36935.1016],[37115.1992,36912.8008],[37094.8008,36888.6016],[37068.8008,36870.1016],[37031.6016,36892.3984],[36959.1992,36870.1016],[36914.6016,36808.8008],[36886.8008,36738.1992],[36819.8984,36699.1992],[36771.6992,36641.6992],[36740.1016,36613.8008],[36717.8008,36686.1992],[36701.1016,36760.5],[36667.6992,36832.8984],[36639.8008,36864.5],[36595.1992,36866.3984],[36563.6992,36834.8008],[36561.8008,36810.6992],[36587.8008,36766.1016],[36600.8008,36740.1016],[36571.1016,36730.8008],[36532.1016,36749.3984],[36506.1016,36777.1992],[36483.8008,36816.1992]]]},\"properties\":{\"label\":\"Tumor\",\"color\":\"#ff0000\",\"keyValues\":{\"class\":\"Tumor\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#0\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.013Z\",\"visible\":true,\"measurements\":{\"area\":663151.82,\"perimeter\":5430.19,\"unit\":\"micrometer\"}}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[38838.6016,38372.3984],[38762.3984,38381.6992],[38706.6992,38431.8984],[38664,38495],[38593.3984,38534],[38630.6016,38599],[38682.6016,38658.3984],[38760.6016,38667.6992],[38836.6992,38665.8984],[38909.1016,38647.3008],[38963,38703],[39026.1016,38743.8984],[39100.3984,38768],[39174.6992,38781],[39213.6992,38782.8008],[39189.5,38745.6992],[39232.3008,38736.3984],[39250.8008,38764.3008],[39323.3008,38797.6992],[39373.3984,38797.6992],[39408.8008,38871.6016],[39465.5,38926.3008],[39560.1992,38925.8984],[39611.1016,38898],[39562.6992,38793.6016],[39503.3008,38769.3984],[39488.5,38736.3984],[39496,38690],[39570.1992,38714.1016],[39640.8008,38745.6992],[39711.3984,38773.6016],[39785.6992,38786.6016],[39859.8984,38803.3008],[39936.1016,38797.6992],[39982.5,38782.8008],[39917.5,38742],[39843.1992,38710.3984],[39770.8008,38690],[39700.1992,38662.1016],[39629.6992,38632.3984],[39555.3984,38619.3984],[39481.1016,38606.3984],[39462.5,38543.3008],[39410.5,38489.3984],[39336.3008,38502.3984],[39314,38522.8984],[39241.5,38495],[39167.3008,38482],[39167.3008,38482],[39146.8008,38409.6016],[39072.6016,38402.1992],[38996.3984,38407.6992],[38924,38379.8984],[38838.6016,38372.3984]]]},\"properties\":{\"label\":\"Tumor\",\"color\":\"#ff0000\",\"keyValues\":{\"class\":\"Tumor\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#1\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.014Z\",\"visible\":true,\"measurements\":{\"area\":15892.14,\"perimeter\":836.73,\"unit\":\"micrometer\"}}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[34914.6016,29049.3008],[34979.3984,29012.5],[35051.3008,29014.1992],[35119.6016,29040.5],[35154.6992,29101.9004],[35172.1992,29170.3008],[35209,29231.5996],[35216.1016,29301.6992],[35242.3008,29368.3008],[35272.1016,29433.1992],[35305.3984,29498],[35300.1992,29568.1992],[35328.1992,29633],[35345.8008,29701.4004],[35415.8984,29708.4004],[35445.6992,29643.5],[35389.6016,29598],[35365.1016,29529.5996],[35386.1016,29461.1992],[35426.3984,29403.4004],[35493,29378.8008],[35543.8008,29429.6992],[35605.1992,29470],[35675.3008,29466.5],[35719.1016,29408.5996],[35789.3008,29392.9004],[35859.3984,29373.5996],[35926,29350.8008],[35982.1016,29305.1992],[36041.6992,29256.0996],[36108.3008,29278.9004],[36164.3984,29324.5],[36206.3984,29382.4004],[36248.5,29443.6992],[36299.3984,29406.9004],[36369.5,29391.0996],[36441.3008,29377.0996],[36509.6992,29392.9004],[36543,29457.6992],[36529,29527.8008],[36516.6992,29585.6992],[36446.6016,29596.1992],[36378.1992,29576.9004],[36315.1016,29536.5996],[36278.3008,29499.8008],[36239.8008,29559.4004],[36225.6992,29626],[36180.1992,29680.3008],[36127.6016,29727.6992],[36062.6992,29759.1992],[35990.8008,29762.6992],[35954,29825.8008],[35919,29888.9004],[35936.5,29959.0996],[35985.6016,30009.9004],[36057.3984,30004.5996],[36127.6016,30016.9004],[36188.8984,30055.5],[36259,30067.6992],[36297.6016,30127.3008],[36351.8984,30081.8008],[36385.1992,30025.6992],[36322.1016,29994.0996],[36281.8008,29932.8008],[36273.1016,29860.9004],[36278.3008,29790.8008],[36266,29731.1992],[36259,29685.5996],[36280.1016,29654.0996],[36346.6992,29676.8008],[36416.8008,29680.3008],[36486.8984,29682.0996],[36557,29689.0996],[36627.1016,29683.9004],[36683.1992,29727.6992],[36704.3008,29796],[36709.5,29866.1992],[36695.5,29936.3008],[36653.3984,29994.0996],[36697.3008,30041.4004],[36648.1992,30095.8008],[36630.6992,30164.1992],[36595.6016,30225.5],[36558.8008,30286.9004],[36574.6016,30355.1992],[36616.6016,30414.8008],[36611.3984,30448.0996],[36635.8984,30490.1992],[36613.1016,30556.8008],[36609.6016,30626.9004],[36620.1016,30693.5],[36604.3984,30761.9004],[36609.6016,30832],[36642.8984,30895.0996],[36604.3984,30954.6992],[36567.5,31016.0996],[36558.8008,31086.1992],[36558.8008,31105.5],[36630.6992,31098.5],[36690.3008,31052.9004],[36758.6016,31028.3008],[36827,31012.5996],[36897.1016,31003.8008],[36954.8984,31045.9004],[36983,31110.6992],[37004,31180.8008],[37019.8008,31251],[37088.1992,31273.6992],[37186.3008,31251],[37160,31182.5996],[37175.8008,31114.1992],[37219.6016,31054.5996],[37286.1992,31028.3008],[37358.1016,31042.4004],[37426.5,31026.5996],[37480.8008,30979.3008],[37550.8984,30981],[37570.1992,30912.5996],[37542.1992,30847.8008],[37480.8008,30800.5],[37458,30761.9004],[37473.8008,30691.8008],[37521.1016,30637.4004],[37577.1992,30591.9004],[37638.6016,30556.8008],[37708.6992,30542.8008],[37768.3008,30581.3008],[37782.3008,30653.1992],[37768.3008,30723.3008],[37773.6016,30793.4004],[37735,30853],[37712.1992,30921.4004],[37687.6992,30988],[37626.3008,31023.0996],[37608.8008,31091.4004],[37629.8008,31159.8008],[37582.5,31212.4004],[37521.1016,31247.5],[37482.6016,31307.0996],[37445.8008,31368.4004],[37382.6992,31400],[37309,31392.9004],[37247.6992,31357.9004],[37196.8008,31308.8008],[37189.8008,31279],[37044.3008,31294.8008],[37044.3008,31294.8008],[37035.6016,31364.9004],[36995.3008,31426.3008],[36956.6992,31485.8008],[36916.3984,31549],[36849.8008,31575.1992],[36779.6992,31584],[36711.3008,31599.8008],[36639.3984,31599.8008],[36585.1016,31594.5],[36593.8008,31666.4004],[36646.3984,31719],[36713,31745.3008],[36784.8984,31747],[36853.3008,31726],[36923.3984,31708.5],[36993.5,31717.1992],[37028.6016,31754],[37089.8984,31803.0996],[37100.3984,31873.1992],[37100.3984,31911.8008],[37149.5,31920.5996],[37167,31939.9004],[37214.3984,31994.1992],[37228.3984,31999.5],[37286.1992,32041.5],[37356.3984,32050.3008],[37398.3984,32109.9004],[37419.5,32109.9004],[37430,32134.4004],[37416,32164.1992],[37428.1992,32187],[37393.1992,32250.0996],[37377.3984,32320.1992],[37335.3008,32379.8008],[37252.8984,32386.8008],[37205.6016,32441.1992],[37137.1992,32425.4004],[37068.8984,32407.9004],[36998.8008,32406.0996],[36942.6992,32453.5],[36947.8984,32523.5996],[37005.8008,32570.9004],[37077.6016,32570.9004],[37142.5,32606],[37202.1016,32646.3008],[37254.6992,32693.5996],[37268.6992,32763.6992],[37224.8984,32842.6016],[37231.8984,32912.6992],[37161.8008,32939],[37091.6992,32925],[37028.6016,32891.6992],[36998.8008,32960.1016],[37021.6016,33028.3984],[37037.3008,33096.8008],[37004,33159.8984],[36933.8984,33151.1016],[36881.3008,33198.3984],[36900.6016,33268.6016],[36963.6992,33308.8984],[37030.3008,33340.3984],[37089.8984,33380.8008],[37116.1992,33447.3984],[37133.6992,33515.6992],[37102.1992,33578.8008],[37049.6016,33626.1992],[36993.5,33670],[36926.8984,33706.8008],[36862,33720.8008],[36814.6992,33780.3984],[36800.6992,33810.1992],[36811.1992,33957.5],[36881.3008,33976.6992],[36919.8984,34010],[36919.8984,34038.1016],[36935.6992,34076.6992],[36921.6016,34117],[36905.8984,34155.5],[36886.6016,34223.8984],[36849.8008,34285.3008],[36791.8984,34325.6016],[36725.3008,34348.3984],[36660.5,34318.6016],[36649.8984,34248.3984],[36649.8984,34176.6016],[36669.1992,34108.1992],[36686.6992,34038.1016],[36720.1016,33973.1992],[36790.1992,33954],[36800.6992,33954],[36790.1992,33815.5],[36721.8008,33833],[36653.3984,33857.5],[36592.1016,33892.6016],[36532.5,33931.1992],[36520.1992,33943.3984],[36469.3984,33996],[36399.3008,34022.3008],[36332.6992,33999.5],[36269.6016,33964.5],[36238,33899.6016],[36181.8984,33854],[36110,33855.8008],[36075,33918.8984],[36094.3008,33987.3008],[36031.1992,34024.1016],[35959.3008,34008.3008],[35906.6992,33961],[35871.6016,33899.6016],[35819.1016,33946.8984],[35755.8984,33978.5],[35685.8008,33980.1992],[35640.3008,33924.1992],[35652.5,33852.3008],[35673.6016,33780.3984],[35668.3008,33710.3008],[35638.5,33645.3984],[35652.5,33575.3008],[35621,33512.1992],[35550.8984,33501.6992],[35484.1992,33528],[35440.3984,33584.1016],[35426.3984,33656],[35449.1992,33722.6016],[35500,33776.8984],[35547.3984,33829.5],[35552.6016,33901.3984],[35580.6992,33966.1992],[35592.8984,34036.3008],[35649,34085.3984],[35712.1016,34120.5],[35775.1992,34153.8008],[35847.1016,34157.3008],[35927.6992,34167.8008],[35969.8008,34225.6992],[35950.5,34262.5],[35896.1992,34260.6992],[35885.6992,34260.6992],[35950.5,34292.3008],[35975.1016,34358.8984],[35917.1992,34399.1992],[35926,34469.3008],[35901.3984,34523.6992],[36089,34670.8984],[36159.1016,34662.1016],[36220.5,34698.8984],[36281.8008,34741],[36325.6016,34798.8984],[36373,34853.1992],[36369.5,34923.3008],[36309.8984,34963.6016],[36243.3008,34988.1992],[36195.8984,35040.8008],[36141.6016,34993.3984],[36117.1016,34923.3008],[36089,34858.5],[36071.5,34788.3008],[36064.5,34718.1992],[36076.6992,34670.8984],[35897.8984,34537.6992],[35897.8984,34537.6992],[35761.8984,34518.3984],[35686.6992,34531.6992],[35603,34614.6016],[35546.6016,34651.3984],[35495.1992,34681],[35444.5,34713],[35349.1016,34781.8984],[35242.8008,34825.3008],[35184.8984,34849],[35114.3984,34867.1992],[35046,34846.1992],[34979.3984,34819.8984],[34926.8008,34767.3008],[34888.3008,34707.6992],[34862,34641.1016],[34835.6992,34574.5],[34765.6016,34553.3984],[34693.6992,34567.5],[34627.1016,34593.8008],[34562.1992,34621.8008],[34534.1992,34688.3984],[34504.3984,34753.3008],[34496.3008,34757.6992],[34488.3984,34759.3008],[34478.3984,34758.6016],[34441.3984,34754.1992],[34380.8008,34800],[34356.1016,34825.6016],[34310.5,34834.8984],[34244.8984,34853.1992],[34229.1992,34783.1016],[34187.1016,34840.8984],[34173.5,34829.6016],[34162,34819.8008],[34143.3984,34782.1016],[34092,34738.3984],[34050.6992,34713.1992],[34016.1992,34663.1016],[33992,34660.3984],[33931.1992,34615.3008],[33918.8008,34610.8984],[33901.3984,34613.1016],[33864.6016,34551.6992],[33796.1992,34532.3984],[33726.1016,34541.1992],[33657.6992,34516.6016],[33638.3984,34446.5],[33603.3984,34385.1992],[33550.8008,34336.1016],[33507,34280],[33485.8984,34350.1016],[33496.3984,34420.1992],[33533.3008,34483.3008],[33533.3008,34555.1992],[33498.1992,34621.8008],[33442.1016,34665.6016],[33370.1992,34667.3984],[33349.1992,34599],[33319.3984,34532.3984],[33270.3008,34481.6016],[33251,34422],[33249.3008,34351.8984],[33277.3008,34287],[33345.6992,34255.5],[33415.8008,34243.1992],[33477.1992,34278.1992],[33468.3984,34208.1016],[33396.5,34153.8008],[33322.8984,34143.3008],[33251,34153.8008],[33179.1992,34166.1016],[33107.3008,34166.1016],[33035.3984,34167.8008],[32961.8008,34159],[32921.5,34097.6992],[32898.6992,34031.1016],[32886.3984,33959.1992],[32786.5,33892.6016],[32735.5996,33817],[32723.4004,33771.6016],[32683.0996,33715.6016],[32688.3008,33705],[32711.0996,33699.8008],[32735.6992,33701.5],[32797,33736.6016],[32842.6016,33719.1016],[32888.1992,33727.8008],[32909.1992,33754.1016],[32909.1992,33717.3008],[32932,33703.3008],[32981.1016,33696.3008],[32932,33675.1992],[32935.5,33629.6992],[32937.3008,33624.3984],[32868.8984,33641.8984],[32797,33641.8984],[32733.9004,33605.1016],[32672.5996,33570.1016],[32604.1992,33547.3008],[32558.5996,33491.1992],[32544.5996,33421.1016],[32485,33377.1992],[32416.5996,33354.5],[32344.8008,33354.5],[32278.1992,33321.1992],[32236.0996,33263.3008],[32199.3008,33200.1992],[32176.5,33133.6016],[32152,33063.5],[32143.1992,32993.3984],[32190.5,32939],[32255.4004,32909.1992],[32302.6992,32854.8984],[32329,32823.3008],[32355.3008,32755],[32329,32688.3008],[32343,32618.1992],[32360.5996,32549.9004],[32353.5,32479.8008],[32311.5,32421.9004],[32253.5996,32378.0996],[32222.0996,32311.5],[32216.8008,32241.4004],[32271.1992,32194],[32315,32137.9004],[32374.5996,32099.4004],[32446.4004,32095.9004],[32514.8008,32080.0996],[32583.1992,32062.5996],[32646.3008,32031],[32695.4004,31973.1992],[32758.5,31934.5996],[32830.3008,31922.3008],[32904,31913.5996],[32930.3008,31915.3008],[32995.1016,31885.5],[33053,31925.8008],[33114.3008,31964.4004],[33116.1016,31966.0996],[33161.6016,31911.8008],[33184.3984,31878.5],[33112.6016,31878.5],[33044.1992,31861],[32972.3008,31861],[32900.5,31869.6992],[32828.6016,31859.1992],[32760.1992,31838.1992],[32695.4004,31806.5996],[32625.1992,31790.9004],[32551.5996,31789.0996],[32478,31789.0996],[32406.0996,31815.4004],[32348.3008,31855.6992],[32288.6992,31897.8008],[32223.8008,31929.3008],[32152,31939.9004],[32097.5996,31889],[32076.5996,31887.3008],[32022.1992,31841.6992],[32006.5,31773.3008],[32029.3008,31706.6992],[32092.4004,31673.4004],[32143.1992,31622.5996],[32201,31573.5],[32269.4004,31550.6992],[32330.8008,31515.5996],[32393.9004,31489.4004],[32441.1992,31436.8008],[32504.3008,31403.5],[32576.1992,31414],[32646.3008,31417.5],[32700.5996,31368.4004],[32760.1992,31324.5996],[32816.3008,31279],[32886.3984,31277.3008],[32958.3008,31291.3008],[33028.3984,31287.8008],[33086.3008,31243.9004],[33138.8008,31194.9004],[33209,31142.3008],[33259.8008,31089.6992],[33314.1016,31040.5996],[33379,31010.8008],[33431.6016,30963.5],[33487.6992,30919.6992],[33528,30860.0996],[33587.6016,30818],[33647.1992,30775.9004],[33706.8008,30733.8008],[33743.6016,30670.6992],[33761.1016,30600.5996],[33773.3984,30530.5],[33773.3984,30458.5996],[33754.1016,30390.3008],[33734.8008,30318.4004],[33757.6016,30248.3008],[33805,30190.4004],[33869.8008,30162.4004],[33883.8008,30158.9004],[33862.8008,30087],[33917.1016,30041.4004],[33985.5,30013.4004],[34046.8984,29978.3008],[34095.8984,29927.5],[34166.1016,29939.8008],[34167.8008,29945],[34188.8008,29874.9004],[34197.6016,29804.8008],[34218.6016,29734.6992],[34250.1992,29669.8008],[34288.8008,29610.1992],[34309.8008,29540.0996],[34343.1016,29473.5],[34355.3984,29422.6992],[34327.3008,29357.8008],[34327.3008,29347.3008],[34341.3008,29331.5],[34371.1016,29338.5],[34439.5,29321],[34513.1016,29319.1992],[34558.6992,29259.5996],[34562.1992,29187.8008],[34600.8008,29128.1992],[34670.8984,29114.1992],[34711.1992,29172],[34711.1992,29243.9004],[34767.3008,29289.4004],[34830.3984,29252.5996],[34876,29194.8008],[34876,29122.9004],[34891.8008,29079.0996],[34914.6016,29049.3008]]]},\"properties\":{\"label\":\"Tumor\",\"color\":\"#ff0000\",\"keyValues\":{\"class\":\"Tumor\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#2\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.014Z\",\"visible\":true,\"measurements\":{\"area\":1023985.54,\"perimeter\":8288.15,\"unit\":\"micrometer\"}}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[45859.3008,30360.6992],[45846.1992,30285.3008],[45917.6992,30253.3008],[45989.3008,30226.9004],[46064.6992,30223.1992],[46096.6992,30153.5],[46153.1992,30095.0996],[46224.8008,30068.6992],[46294.5,30036.6992],[46360.3984,29993.4004],[46390.5,29923.6992],[46460.1992,29891.5996],[46522.3984,29846.4004],[46543.1016,29805],[46503.5,29786.1992],[46471.5,29774.9004],[46473.3984,29725.9004],[46511.1016,29682.5996],[46528,29644.9004],[46539.3008,29611],[46514.8984,29537.5],[46471.5,29471.5996],[46420.6992,29415.0996],[46465.8984,29351],[46541.1992,29356.6992],[46586.3984,29418.8008],[46633.5,29479.0996],[46705.1016,29511.0996],[46722.1016,29520.5996],[46665.5,29465.9004],[46676.8008,29390.5996],[46731.5,29386.8008],[46727.6992,29311.5],[46804.8984,29315.1992],[46880.3008,29326.5],[46955.6016,29336],[47032.8984,29384.9004],[47076.1992,29447.0996],[47121.3984,29509.3008],[47138.3008,29584.5996],[47187.3008,29644.9004],[47196.6992,29650.5],[47194.8008,29575.1992],[47258.8984,29533.6992],[47257,29530],[47187.3008,29494.1992],[47230.6016,29430.0996],[47307.8984,29418.8008],[47379.3984,29443.3008],[47451,29413.1992],[47484.8984,29405.6992],[47405.8008,29390.5996],[47360.6016,29324.6992],[47328.6016,29255],[47362.5,29185.3008],[47434.1016,29155.0996],[47505.6016,29128.8008],[47573.5,29093],[47641.3008,29059.0996],[47709.1016,29021.4004],[47775,28981.8008],[47825.8984,28925.3008],[47882.3984,28874.5],[47893.6992,28865.0996],[47967.1016,28840.5996],[48027.3984,28793.5],[48085.8008,28778.4004],[48100.8984,28804.8008],[48080.1992,28878.1992],[48027.3984,28932.9004],[47974.6992,28989.4004],[47931.3984,29051.5],[47882.3984,29109.9004],[47835.3008,29170.1992],[47778.8008,29236.0996],[47765.6016,29311.5],[47822.1016,29366.0996],[47897.3984,29354.8008],[47963.3984,29315.1992],[48038.6992,29292.5996],[48104.6992,29253.0996],[48180,29262.5],[48247.8008,29300.1992],[48294.8984,29330.3008],[48342,29268.1992],[48417.3008,29270],[48487,29300.1992],[48520.8984,29349.0996],[48596.3008,29339.6992],[48667.8984,29364.1992],[48715,29426.4004],[48790.3008,29437.6992],[48831.6992,29501.6992],[48839.3008,29577.0996],[48831.6992,29652.4004],[48869.3984,29718.3008],[48916.5,29778.5996],[48882.6016,29846.4004],[48854.3008,29918],[48854.3008,29995.1992],[48841.1992,30070.5996],[48822.3008,30144],[48824.1992,30219.4004],[48803.5,30292.9004],[48780.8984,30368.1992],[48769.6016,30443.5],[48769.6016,30517],[48743.1992,30588.5996],[48730,30665.8008],[48705.5,30737.4004],[48658.3984,30797.6992],[48611.3984,30858],[48560.5,30914.5],[48519.1016,30978.5],[48470.1016,31036.9004],[48439.8984,31108.5],[48447.5,31183.8008],[48487,31249.8008],[48466.3008,31325.0996],[48428.6016,31394.8008],[48407.8984,31470.0996],[48338.1992,31502.1992],[48262.8984,31511.5996],[48238.3984,31440],[48206.3984,31515.3008],[48198.8008,31590.6992],[48142.3008,31645.3008],[48083.8984,31699.9004],[48050,31767.8008],[48023.6992,31839.3008],[48025.5,31856.3008],[47974.6992,31912.8008],[47906.8984,31950.5],[47854.1016,32005.0996],[47837.1992,32023.9004],[47912.5,32033.3008],[47987.8984,32037.0996],[48059.3984,32008.9004],[48127.3008,32046.5],[48148,32121.9004],[48164.8984,32197.1992],[48174.3008,32272.5996],[48187.5,32347.9004],[48213.8984,32419.5],[48257.1992,32485.4004],[48270.3984,32560.8008],[48277.8984,32636.0996],[48276.1016,32711.5],[48268.5,32786.8008],[48277.8984,32862.1992],[48283.6016,32937.5],[48287.3984,33012.8008],[48264.8008,33092],[48245.8984,33167.3008],[48215.8008,33238.8984],[48195.1016,33312.3008],[48166.8008,33385.8008],[48121.6016,33485.6016],[48085.8008,33553.5],[48036.8008,33611.8008],[48012.3984,33660.8008],[47969,33724.8984],[47895.6016,33745.6016],[47820.1992,33741.8008],[47744.8984,33732.3984],[47669.5,33730.5],[47596.1016,33707.8984],[47532,33662.6992],[47515.1016,33589.1992],[47562.1992,33529],[47599.8008,33483.8008],[47520.6992,33483.8008],[47445.3984,33485.6016],[47373.8008,33512],[47298.3984,33515.8008],[47223.1016,33491.3008],[47147.8008,33463],[47100.6992,33402.8008],[47031,33370.6992],[46963.1992,33331.1992],[46895.3008,33291.6016],[46835.1016,33244.5],[46784.1992,33188],[46759.6992,33129.6016],[46772.1016,33087.5],[46707,33054.3008],[46663.6016,33003.3984],[46647.8008,32945.6016],[46620.3008,32935.6016],[46535.6016,32903.6016],[46521.3008,32859.1992],[46473.3984,32818.8008],[46460.1992,32743.5],[46424.3984,32673.8008],[46349.1016,32671.9004],[46271.8984,32683.1992],[46246,32646.6992],[46205.8984,32641.8008],[46138.1016,32607.9004],[46068.3984,32641.8008],[46057.1016,32656.8008],[45989.3008,32622.9004],[45934.6992,32572.0996],[45866.8984,32536.3008],[45851.8008,32460.9004],[45789.6016,32413.8008],[45721.8008,32376.1992],[45646.5,32351.6992],[45573,32334.6992],[45499.6016,32312.0996],[45431.8008,32274.5],[45377.1016,32217.9004],[45341.3008,32167.0996],[45284.8008,32106.8008],[45296.1016,32054.0996],[45343.1992,31990],[45367.6992,31916.5996],[45418.6016,31856.3008],[45454.3984,31788.5],[45473.1992,31713.0996],[45493.8984,31634],[45510.8984,31560.5996],[45501.3984,31485.1992],[45505.1992,31409.9004],[45522.1992,31334.5],[45493.8984,31262.9004],[45473.1992,31230.9004],[45444.8984,31159.3008],[45377.1016,31119.8008],[45333.8008,31057.5996],[45307.3984,30986],[45232.1016,30969.0996],[45194.3984,30903.1992],[45250.8984,30852.3008],[45320.6016,30884.3008],[45396,30861.6992],[45420.3984,30790.0996],[45486.3984,30752.5],[45537.1992,30705.4004],[45561.6992,30633.8008],[45618.1992,30582.9004],[45693.6016,30569.8008],[45731.3008,30503.8008],[45806.6016,30498.1992],[45881.8984,30511.4004],[45897,30515.0996],[45874.3984,30439.8008],[45859.3008,30360.6992]]]},\"properties\":{\"label\":\"Tumor\",\"color\":\"#ff0000\",\"keyValues\":{\"class\":\"Tumor\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#3\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.014Z\",\"visible\":true,\"measurements\":{\"area\":540857.8,\"perimeter\":4034.61,\"unit\":\"micrometer\"}}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[48541.6992,32167.0996],[48601.8984,32217.9004],[48598.1992,32295.1992],[48586.8984,32370.5],[48564.3008,32383.6992],[48592.5,32455.3008],[48594.3984,32498.5996],[48669.6992,32500.5],[48692.3008,32513.6992],[48720.6016,32442.0996],[48720.6016,32364.9004],[48713.1016,32287.5996],[48671.6016,32221.6992],[48650.8984,32148.3008],[48713.1016,32103],[48767.6992,32050.3008],[48814.8008,31988.0996],[48816.6992,31988.0996],[48758.3008,32039],[48684.8008,32059.6992],[48607.6016,32050.3008],[48549.1992,32001.3008],[48519.1016,31931.5996],[48504,31854.4004],[48494.6016,31779.0996],[48488.8984,31765.9004],[48456.8984,31835.5996],[48381.5,31833.6992],[48343.8984,31805.4004],[48313.6992,31875.0996],[48261,31931.5996],[48262.8984,32008.9004],[48264.8008,32012.5996],[48342,32025.8008],[48387.1992,32088],[48411.6992,32152],[48487,32140.6992],[48541.6992,32167.0996]]]},\"properties\":{\"label\":\"Tumor\",\"color\":\"#ff0000\",\"keyValues\":{\"class\":\"Tumor\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#4\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.014Z\",\"visible\":true,\"measurements\":{\"area\":6512.4,\"perimeter\":553.61,\"unit\":\"micrometer\"}}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[46212.8008,20419.8008],[46202.6992,20338.8008],[46166.3008,20263.9004],[46146,20185],[46142,20099.9004],[46142,20014.9004],[46142,19929.9004],[46123.8008,19850.9004],[46085.3008,19778],[46046.8008,19705.0996],[45978,19646.4004],[45923.3008,19575.5996],[45893,19492.5996],[45864.6016,19413.5996],[45836.3008,19336.6992],[45832.1992,19255.6992],[45888.8984,19190.9004],[45986.1016,19166.5996],[46059,19203],[46103.5,19273.9004],[46174.3984,19314.4004],[46255.3984,19330.5996],[46320.1016,19280],[46403.1016,19294.1992],[46472,19338.6992],[46542.8008,19381.1992],[46597.5,19441.9004],[46676.5,19462.1992],[46749.3008,19500.6992],[46818.1992,19545.1992],[46872.8008,19605.9004],[46943.6992,19646.4004],[46998.3984,19707.1992],[47038.8984,19782.0996],[47051,19804.3008],[47051,19721.3008],[47075.3008,19668.6992],[47146.1992,19711.1992],[47217,19755.8008],[47283.8008,19806.4004],[47336.5,19871.1992],[47366.8008,19948.0996],[47433.6016,20000.6992],[47470.1016,20075.5996],[47541,20120.1992],[47619.8984,20142.4004],[47682.6992,20195.0996],[47763.6992,20221.4004],[47840.6016,20251.8008],[47921.6016,20265.9004],[47992.3984,20306.4004],[48051.1016,20363.0996],[48115.8984,20415.8008],[48142.3008,20492.6992],[48213.1016,20543.3008],[48288,20581.8008],[48362.8984,20622.3008],[48427.6992,20654.6992],[48478.3008,20719.4004],[48476.3008,20800.4004],[48458.1016,20883.4004],[48413.5,20954.3008],[48342.6992,20996.8008],[48354.8008,21077.8008],[48300.1992,21138.5],[48292.1016,21219.5],[48243.5,21288.4004],[48188.8008,21349.0996],[48115.8984,21387.5996],[48032.8984,21387.5996],[47951.8984,21377.4004],[47881.1016,21420],[47818.3008,21472.5996],[47747.5,21515.0996],[47666.5,21503],[47585.5,21507],[47506.5,21488.8008],[47435.6992,21529.3008],[47407.3008,21606.1992],[47395.1992,21687.1992],[47381,21768.1992],[47324.3008,21830.9004],[47245.3984,21861.3008],[47217,21869.4004],[47194.8008,21948.4004],[47206.8984,21990.9004],[47176.5,22005.0996],[47140.1016,22023.3008],[47107.6992,22009.0996],[47081.3984,21930.0996],[47028.6992,21861.3008],[46947.8008,21863.3008],[46913.3008,21895.6992],[46897.1016,21873.5],[46872.8008,21865.4004],[46844.5,21875.5],[46830.3008,21899.8008],[46832.3984,21926.0996],[46840.3984,21956.5],[46808.1016,21984.8008],[46763.5,22007.0996],[46682.5,22009.0996],[46631.8984,21997],[46571.1992,21942.3008],[46488.1992,21952.4004],[46447.6992,21974.6992],[46409.1992,21954.4004],[46366.6992,21893.6992],[46346.5,21916],[46318.1016,21992.9004],[46257.3984,22047.5996],[46186.5,22090.0996],[46119.6992,22136.5996],[46048.8008,22179.1992],[45973.8984,22213.5996],[45890.8984,22221.6992],[45809.8984,22189.3008],[45783.6016,22160.9004],[45795.8008,22128.5996],[45868.6992,22086],[45931.3984,22031.4004],[45998.1992,21982.8008],[46059,21928.0996],[46046.8008,21847.0996],[46083.3008,21774.3008],[46123.8008,21750],[46154.1016,21747.9004],[46180.3984,21754],[46220.8984,21745.9004],[46239.1992,21713.5],[46237.1016,21679.0996],[46182.5,21656.8008],[46164.1992,21614.3008],[46186.5,21535.4004],[46265.5,21515.0996],[46277.6016,21511.0996],[46220.8984,21434.0996],[46164.1992,21424],[46119.6992,21355.1992],[46109.6016,21328.8008],[46061,21262],[46004.3008,21199.3008],[45937.5,21152.6992],[45909.1016,21075.8008],[45909.1016,20986.6992],[45931.3984,20907.6992],[45980,20836.9004],[46054.8984,20796.4004],[46125.8008,20838.9004],[46196.6016,20885.5],[46271.5,20917.9004],[46346.5,20952.3008],[46429.5,20956.3008],[46510.3984,20950.3008],[46538.8008,20871.3008],[46524.6016,20788.3008],[46494.3008,20709.3008],[46441.6016,20646.5996],[46368.6992,20596],[46291.8008,20561.5],[46227,20510.9004],[46212.8008,20419.8008]]]},\"properties\":{\"label\":\"Tumor\",\"color\":\"#ff0000\",\"keyValues\":{\"class\":\"Tumor\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#5\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.014Z\",\"visible\":true,\"measurements\":{\"area\":217970.99,\"perimeter\":2692.35,\"unit\":\"micrometer\"}}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[47398.3008,32603.1992],[47363.1016,32637.3008],[47333.6992,32676],[47312.6016,32718.1992],[47289.1016,32759.3008],[47265.6992,32800.3984],[47243.3984,32842.6016],[47223.3984,32886],[47205.8008,32930.6016],[47209.3008,32977.5],[47216.3984,33025.6992],[47235.1992,33070.1992],[47262.1016,33109],[47289.1016,33150],[47325.5,33180.5],[47370.1016,33198.1016],[47417,33205.1992],[47466.3008,33212.1992],[47514.3984,33212.1992],[47560.1992,33225.1016],[47597.6992,33255.6016],[47614.1992,33300.1992],[47655.1992,33327.1992],[47701,33316.6992],[47733.8008,33282.6016],[47757.3008,33241.6016],[47778.3984,33199.3008],[47792.5,33152.3984],[47798.3984,33104.3008],[47798.3984,33055],[47763.1992,33016.3008],[47774.8984,32970.5],[47807.8008,32935.3008],[47784.3008,32893.1016],[47753.8008,32856.6992],[47728,32814.3984],[47709.1992,32769.8984],[47677.5,32733.5],[47652.8984,32692.4004],[47628.1992,32651.4004],[47615.3008,32605.5996],[47591.8984,32563.3008],[47546.1016,32551.5996],[47501.5,32571.5996],[47460.3984,32596.1992],[47413.5,32598.5996],[47398.3008,32603.1992]]]},\"properties\":{\"label\":\"Exclusion\",\"color\":\"#00ff00\",\"keyValues\":{\"class\":\"Exclusion\"},\"fillEnabled\":false,\"id\":\"https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/annotations/tumor_091.xml#6\",\"type\":\"polygon\",\"created\":\"2026-12-04T15:35:51.014Z\",\"visible\":true,\"measurements\":{\"area\":15680.28,\"perimeter\":493.46,\"unit\":\"micrometer\"}}}]}"
+  },
+  "pictures": {
+    "pn_d5460befe43a4855": {
+      "url": "pictures/a.webp",
+      "type": "image/webp",
+      "render": {
+        "width": 1417,
+        "height": 1240,
+        "renderedAt": "2026-12-04T15:38:10.130Z",
+        "picture": "65ddde7b",
+        "box": {
+          "w": 600,
+          "h": 525
+        },
+        "facts": {
+          "micronsPerPixel": 7.791107979251943,
+          "rgb": true,
+          "ranges": {
+            "0": {
+              "min": 0,
+              "max": 255
+            },
+            "1": {
+              "min": 0,
+              "max": 255
+            },
+            "2": {
+              "min": 0,
+              "max": 255
+            }
+          }
+        },
+        "brightness": 0.679,
+        "barBrightness": 0.807,
+        "lumaGrid": "b7b7b6b6b1b7b6b6b7b4b6b6b5b5b5b6b5b3b5b6b5b6b7b5b7b7b7b6b6b6b7b6b7b9b8b8b8b8b8b8b9b8b7b8b8b7b7b5b6aaaeb6b8b8b8b9b8b8b9b9b7b8b6b6b7b7b5b8b6b6b7b6b7b5b6b6b6b5b4b1a38e92b0b0b4b6b7b6b7b4b8b6b7b7b7b7b7b7b8b7b6b6b6b6b7b6b6b4b3b2918f685f72a4afb4b6b7b8b7b7b6b7b7b8b7b7b8b9b8b7b7b7b7b7b7b9b2acaf58141d1b1e1e5fadb6b7b7b8b8b8b8b9b9b6b5b8b7b6b5b5b6b5aba6a590766e301c17181a171754899eb3b6b6b7b6b6b6b8b6b6b8b7b7b6b2a79f878e8b71301e1b2326211b141d5b8db4b5b6b7b6b6b7b7b6b6b6b7b6b5a2a58b6a8e78431b1c1f2a191d1f181e1e3786afb4b4b4b7b7b8b6b6b6b5b5b191967f89752d1837351e2a21282b27251c221f81a0b5b6b6b5b6b3b8b6b6b58d91797e8a311f399d8965623b28191f1e24211c2b8fb5b7b7b7b7b7b7b4b48b896d695d2d2019276e90838286232726191e18162936aab6b6b6b7b7b6b1ac8f51887d212a2523359183888b601e281e27251f201d2877b3b6b3b9b8af95a1645a9c531d241b2d3a6a9c8782452c2c2e34291c28302d4fb6b7b8b6b698aa8c788f93451c24252f2a2449291f19282f2b261b1c1f1a1f21a8b5b6b7aeae9d6aab9c9c701c2e374420492b272021212921262428171a1a1f96b6b6b7aca99184a58c9fa03a3d7a5f583921242621282924251b27191c1a2097b6b6b6a69f8d9fa29a93985c288a602e221c2120272a28252c1f1f2125212f8db5b5b7aea2a1a8a1a06c74804e533e1f1d1f222027231f24231c291f25296b75b3b7b69e9e92a0a5946e6f8c3a24202c1c272522212b29332924243436788f7dabb6b6ac8c94a2a076718e5e28302923191c2a273029282d2e281e22317878a6aab6b7a4a0879794957e2f68957a4e221d202636312d2e1e1d25202b3d7d7da3b3b7b6ac8888a6959c3970a6a490885a1a1b2a28242a1f181f1a18213f89a4b0b6b6b7b29aa4989e996a989ab0a19c2e231c1e3625221f1b1e1516184e9ab4b6b7b8b7b5b6a5949c8e648aa3a2a9884a2d1716181f292e291c1f1e1f78b5b6b7b7b7b6b5b6a7979c8d5979a6a49d8d631c13181924462c221e1a247aa9b6b6b6b6b6b8b7b5a6959fa5836aa0a2a0873223181b3f849a5d3f262b7eacb5b6b6b6b4b6b7b6b6b4a49d999a5b8e8798601a1e1d3c938fa1a49f9b9fb2adb6b3b5b3b2b5b6b6b6ae839397963f738570251d365e839d8e9ea5abaca5b6b4b6b5b6b6b6b6b8b8b7b7b68790a285451c322853969998a596adae9eb0b5b6b6b6b5b5b6b6b6b6b6b5b5a195a3a99f94616a8e97a1aeafb2b4b4b3b4b6b6b6b5b4b4b4b5b5b3b7b7b7b7b6aca8b18da09ea3a3abb1b6b6b7b7b7b5b6a1a9b6b6b6b6b5b7b6b6b7b7b7b6b6b6b296a7ada4a5b3b5b7b6b7b7b7b6b5b98a9fb5b5b5b5b6b5b5af"
+      }
+    },
+    "pn_5755259a8560458a": {
+      "url": "pictures/b.webp",
+      "type": "image/webp",
+      "render": {
+        "width": 685,
+        "height": 591,
+        "renderedAt": "2026-12-04T15:39:05.147Z",
+        "picture": "8f0190a7",
+        "box": {
+          "w": 290,
+          "h": 250
+        },
+        "facts": {
+          "micronsPerPixel": 2.5098395216212186,
+          "rgb": true,
+          "ranges": {
+            "0": {
+              "min": 0,
+              "max": 255
+            },
+            "1": {
+              "min": 0,
+              "max": 255
+            },
+            "2": {
+              "min": 0,
+              "max": 255
+            }
+          }
+        },
+        "brightness": 0.401,
+        "barBrightness": 0.393,
+        "lumaGrid": "1d273724212036201a1f202d382d2128222b1f161f2f30202b242e2835292f35262324362f352e1a242d2c2928201c282e2819272a33241e2938433b2c2b2a3d2028212b1d201c34272b312e1e2720202d2c2f2a2728332428373d24302e2027242427242039363137301c2525232e373d33492b323830232c283b2335363229312d2b272038303329333220222a363028392e37353d24222b2d382e2f3c322d163428202b2624252e272732263633363f3730382a22202a2d352f362b362e3b241b292a1a33202f25272a1d2f26322d313432273533293b212b2a313b372823211f242f3128222b28342b25322c32343d2e2c3d3c363d3c2f24443630202d242125211d30352b29302120292a29323a2c392c423b3741373f334133232f272d211e1a252d2a2332252a2a2d373933312e2f3e4c2c2e2b223f2c4034371730351c272127241e29382a2026353d2b3a33332f3b383929342c2d3c3b1e331a1d32231d262a3031262a2a32262d4e362b3335382c3d2a2b2f2d2c31282a2123221f24211e2a252b2f273033282b3b30414a29352f3138352e2e3225302b251e1a2a222121242026373a242d3335463c252e282c3d33333333292b242a2e232d213319291c232833242d2d322b33322f2a2b3534343e3c4b3446372c2731293e1f271d1b2523422a3626392b31292d2a2d2c323b35342e312c3539322927294330281d1e1f24212c28352e362b2d3538323e4f323435343c3f3d3531373625251f24231d1f231b27322e292f2c2d2a343831342e3334322c2e2b2729352d322b17242c1a20232c31363529303434363623363e363249303528343c332b3a2e3727152024172028282f413a2b3c2f2e38422c3b333826313b3536372e301a242a242023291e1d212b393831272b2a2e2e3b3035332938352a23314a2f211d202e29282617252329282c312d262c252c2f352e2e302c31413238382d2e1d381f32271d202025132122302c3337322a32272d293f4738423e2f322d2f28372b322728262b251d19251e23202a3a3331342a363031322a2234332f2d362f291e222a1f211e22291823282d2628283f2e37342d2736334125312d374535342c28232432152c1e1d1c1f1e24202a26392b2c2f332e393c3428302f1e22202e2a33222c2a2125151828171f16201f3e261c3133292b272b3037322228203d322a2232302c28173a24161523231a20172e272d2b282f314449362c1e2225382722292d2c1c24231a1e181c17172d1c203a202a353036262b392b38151621222624362a28332117161c1c1e1b1c1d211e25252e2d2d221c292c2639252e1c282e19232a312d37191c1c1e1b20151f1a201b31222f251f1b4f4234392438272a222f231b2f284615171d1c1d131c2a1d221e1719241921393e334133282b19322b22312f243039"
+      }
+    },
+    "pn_1a864018cbf14d52": {
+      "url": "pictures/c.webp",
+      "type": "image/webp",
+      "render": {
+        "width": 680,
+        "height": 591,
+        "renderedAt": "2026-12-04T15:39:17.201Z",
+        "picture": "17b6f022",
+        "box": {
+          "w": 290,
+          "h": 250
+        },
+        "facts": {
+          "micronsPerPixel": 0.5322425779963508,
+          "rgb": true,
+          "ranges": {
+            "0": {
+              "min": 0,
+              "max": 255
+            },
+            "1": {
+              "min": 0,
+              "max": 255
+            },
+            "2": {
+              "min": 0,
+              "max": 255
+            }
+          }
+        },
+        "brightness": 0.454,
+        "barBrightness": 0.465,
+        "lumaGrid": "3178546669438575242d403536193332221d4f3a323739362e29291b4231312f433e2663451d3a3e56422e330d3a2f242c37372f343d3b352240332c21302c2e4e342032334b352e31283c2e4430261b3024262d262b2e402f45242f363c34304528402b50573032273133322f39281a2723292626384c4736452229324f3325363342432728252823283f4037392625242e356e493e403f35243c272f31378450474a273c1f25232b2e453c2b34342725293e6d2d453b3972803b43392f373e2f3f3b2632352e324437282f24232621342e2d262d353e37453e2e404e3f303232392a30554b2b323b1b1e2c2d282a53313b2e4239363937493146433a252d354033183e33272a331d2c3f303a294c38304c343c3528354d343a2a354a304f2f382b2b2e31342d222065373743732b2d362f4a3b48203f333429354938313b4138383f233c425116505b203544714f38402e4045413e3637312c555a31232041502e261c3741485f5d1d2b30372d22284132403a322b57263825664e413c35295950253d353c43544a1c261e251f182f532b2f31393b2127252927343d27352d3834282f4d53482b201e282a1f162a35352b2939454930284d554637411e564e272a29372b383b35253a253b2f2633252c3532623f3a2c337e5428383a33322d3d3638372e2d262f3e4b2337432e2c2a32392d3b302c47383638342c2e2b34281e24322e2c3430302634418f884027258874304431213c382d254b45342d3c37342024383c32254f2d2a4450373394404e3c2a1f413ca42b3530282e2f395b343b4a3656262a67a95c3b474553395c54303f2c273f3055343a4737393f3e3a222c5f66382e2c3282584c4d4a572b313d4a372a523333342335372e374a4140382c31412e292f412c243729264a44432e363d323367482f55332624323834392c2d323a2e382d2e26332531282a312332402f2a3234333339361e192227332f2b28333636302f2c3d3d2c2a2b353b35543e27383732393539314024421f32342f313f3764572b2b3b4e38353a4025392c32232134322c4533401e2839322321353d352149843538352a34352f27384e3c2f4027273b442f2e28424533333a26395333243e23383b2e412922282d3452432f3631302f382e2f2e2b3a5144292933394a233a281f2e402e281e383333302f364528172c262f3536385c61502e292e2a281f2a3b40313f23332c29263b2d4c2f523422322e335b34433334282a3434432a2c543a24285e4c2c392d2f3c4c80284929293a33395526326aa2533c4f3126302832262f3b614b2e27352b2b525e2139343d2b322a402b28848c2826373a323832292a3c2b39262c2e3c37303a28302f365b3330302f2b4535413729322f2b382f8549324c6f3031334153312c3d3f7b423f1f274c4f2f4320471f212b39"
+      }
+    },
+    "pn_f3cac6c400f948dc": {
+      "url": "pictures/fig2-a.webp",
+      "type": "image/webp",
+      "render": {
+        "width": 1051,
+        "height": 1240,
+        "renderedAt": "2026-12-04T18:41:17.069Z",
+        "picture": "d089d6ff",
+        "box": {
+          "w": 445,
+          "h": 525
+        },
+        "facts": {
+          "micronsPerPixel": 1.0161381679391057,
+          "rgb": true,
+          "ranges": {
+            "0": {
+              "min": 0,
+              "max": 255
+            },
+            "1": {
+              "min": 0,
+              "max": 255
+            },
+            "2": {
+              "min": 0,
+              "max": 255
+            }
+          }
+        },
+        "brightness": 0.477,
+        "barBrightness": 0.655,
+        "lumaGrid": "2c272d2e293f2f383146391f38221c292f36343021361d342c59a3a08daea5a422253e3855384c443e393022202133212f16272c292237332a3f967fa2acb3ac233431382e3e3432202d2827282332292d3a2d2c2948323c3b2f389aa9988aa334382a192f242434242e332c28253b2f28363035403c362c2f336b84ada99ab32b211f2522212a2b232b2920312243341d284534333443402d232e6297b29f9f2117132f381c242a292a20263438312a243a2e3b40433f3a2d39334770a6a4ac1a1f2c2420262723201c1d1c2033312f3433314845403f3d354e473b70a78899512e272522262734243224312f37382e2f31292d34323b354238573d44a575844131272e3c3d272920321f2a38302d302c39412b3d3935322d402d52689160ac3426232a3e2c2938203c3e405a30294a3c3b37423b30313b3a3a2730495b8d9d1923262d2c262a2431333a402f373128334d353941343b463a3d3b37458ca1aa1e1a1a2b2a1f1f2a2c323a27293838302e2f2f2e3c282a3a3a3636374d629d97172c26272b202531272a3232383d3033313a2b37403039363c402f3f7b616d94272923272c2a291e363f3d3d3b2d2a2b2b343237323439404e52375c90687c9b311b161f2d3f2f312f292b41312d3a31302e2d3d2f2c483e2f3c3f99a085b1a72a1e221d3236312a27322d32232f312225283535333a3937353e47849e9b8d9b1d30231a243032212a402b342e3b312d383e2d3e393941323333528ca89ba69d231f1e262c2339263331393b333c2e2f303c273349422b30353aa2a0a890a8a82026271d322f3834383234292e382c3b3b422f37423c2a5b72818daa9793b38e0e23241e2b5a3b28302f2e3b35393a272535473c3e402c2f5370a79f676ea88c2e3118222b302f2924312a373b25382c3e36302c3d382e497f626a663f7ea5a11b2d1d28233f37333326233033342b2d313f41335144346aa89d55305baba5871424222022201e21333b313133242d3031253532353c42316fae7e34a09bad9a192427172f2a292338362b302b212f2f252d352a3935454a42a2a261afad8c8f282a271e1a27292727221722362a27313b33241d392f264468b2a87facb190a6273a251f18262923251c1d1b252a2f1d39232f1d20423040489ea89aaf9691a028172a1e2b1d171c201f29240f1a323936201b2822364a3d609e79a89e90a2ad21221e1121211719252c251f1f171839345029281d40623cac908dab9c9aabaa1c1516231c2520192d221e291b1b252c1d2926302b372c427e839dad7f9ba3a52023202413151d1b192d1d1322201f29172c1e362e3d2a3e7796a1868098b28b1719191c181d22163b2d1b1f1d282427241f241b2d2a35908b90af9498a09d9a151e161a1e0f20242b202320201f1e20272e372f22483297a4a4a9959d99869a"
+      }
+    },
+    "pn_38b6600e18034b7b": {
+      "url": "pictures/fig2-b.webp",
+      "type": "image/webp",
+      "render": {
+        "width": 1051,
+        "height": 1240,
+        "renderedAt": "2026-12-04T19:53:31.539Z",
+        "picture": "0236a90e",
+        "box": {
+          "w": 445,
+          "h": 525
+        },
+        "facts": {
+          "micronsPerPixel": 0.22863773083920075,
+          "rgb": true,
+          "ranges": {
+            "0": {
+              "min": 0,
+              "max": 255
+            },
+            "1": {
+              "min": 0,
+              "max": 255
+            },
+            "2": {
+              "min": 0,
+              "max": 255
+            }
+          }
+        },
+        "brightness": 0.432,
+        "barBrightness": 0.46,
+        "lumaGrid": "1c2f292f3a382d3e3a4c25263e4037332f3a1d1f1b2629292439323c36365d2f302a221c454142421b2b273621492937373b292b491d273b3b322c34578f4f38282234252a1b312822311e243836272b333037242248414f54302c40494b44342d2c1f252c39262f2f272429312e1b3b393438292d333b2a3b5c5b3037442e3223381c3531322b362b21221e243a31373f52482646354c31454a342348224c7f32281a192e29293338212c2c3756554531222c2b37392f333a383e27384857702f231f2f3623313048311c39553d382c2522243b304d33343e352c433d313d4d383c2d2d2e28323f463430272e20222528252248244b4f252e2d42284337312337362f3d37524728303339212b1f253b121c244b3d38594927414a424e36222a292c2b2b3b56332c3d2d2a15304a1823282c162f311e354a3637323d38201f242d24362f342f35393048351a2a223a1d2b291f171d3d3433274233222d3f392b3530422e362432432f3a1f191a2f262a181916181c263d432a3a405d7c662621303230544531504a2026151e1b181e2021211c17222a4541393529473e3927322f2b26373739433034181c4c160f2c1827121b241b2228574a4c3130374540362d491f383b35453419141b6420221324391a3325332c181c333950234a53473928272c2f2c392c221a111137191b1940201d23201a1927164829453a323b5a2b2d1a2a48304e461c3719213a222e2c2c1a22291c2d1e1713462d2d25462d3e281e29313136312a1f1e0e242a22331c1d312634221b232545874b3b292e36383e1f1f2d4f502c332f193024221a1e201a1b191c2d0f1a18264735382d272f2b4e342e16474949313120211d212a23302825221828311a2219335f3b382e4a463d333c2324484a353a21242d261e222229172123201d1d3a2a4358342a484e2f3f26292325435a3233243c1f15181e141021161737362530102c41353f3d543e4c372f312f3942302a2956252a3b2b1e201d1b171a4c21142c533a27442d3b285a2e5c723d3a2a3b36392a3e344551403849341f20181f141b414b305e512c365a4786632d6c2f2b5a7a74292d24523432422b3d301c16192e3d573a7a8035467d2c2c41423f2f28949a9a3c212f2e32312c2f2e23121e36252e32273a342655702f2e4e423a263082a19f424a5c24231f3b523a2733323d2a1e2226291a292842262b1c322f3a302d3a262c625733222829362f32373e222c314c33363a473122361425302134332521512c3c31322c212d2c2538272a28186c8c3644304b2d3b2d342620251c3c24262735642d2c2518151728413c22262e383151373d3425352526273328221f14332d31341b201d371d4139394a474930291d272927225e372c46381c22251a26201c1c182a1b22231d362d61463142443d2b2725243b4531"
+      }
+    }
+  }
+}

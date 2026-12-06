@@ -1,0 +1,1 @@
+const t="This part of jsPDF is not used by Find Nuclei.";function n(){throw new Error(t)}const s=new Proxy(n,{apply:n,construct:n,get:n});export{s as Canvg,t as UNSUPPORTED_MESSAGE,s as default,s as sanitize};

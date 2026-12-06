@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://find-nuclei.github.io/schemas/darkroom/v1.json",
+  "title": "Find Nuclei Darkroom document file",
+  "description": "A Darkroom document saved as a file (Save as file…): the document as Darkroom keeps it, the annotation copies its panels show, and, for a file hosted on a web site, pictures beside it. Darkroom knows the file by its content (format and the document's schema), never by its name. Fields Darkroom does not know are ignored. Each image panel holds a panel recipe, described by https://find-nuclei.github.io/schemas/view/v1.json.",
+  "type": "object",
+  "required": ["format", "version", "document"],
+  "properties": {
+    "$schema": {
+      "const": "https://find-nuclei.github.io/schemas/darkroom/v1.json"
+    },
+    "format": {
+      "const": "find-nuclei-darkroom"
+    },
+    "version": {
+      "description": "The file format's version. Darkroom refuses a file with a version it does not know yet, with a sentence.",
+      "const": 1
+    },
+    "document": {
+      "$ref": "#/$defs/document"
+    },
+    "annotations": {
+      "description": "The annotation copies the document's panels show, each the exact JSON text Darkroom kept, under its content key (the first 32 hex digits of the text's SHA-256). A panel whose copy is missing opens with its annotations off.",
+      "type": "object",
+      "propertyNames": { "pattern": "^[0-9a-f]{32}$" },
+      "additionalProperties": { "type": "string" }
+    },
+    "pictures": {
+      "description": "Pictures by panel id. A picture inside the file is a base64 data URL, read from any file: Save as file… puts there the pictures of panels that cannot travel (a panel from a file or a server on the computer that saved it, a plain http address) and the files of picture panels, when its check box is on. A picture beside a hosted file is an address on the file's own origin, read only for a file opened from a link, so it opens drawn. Darkroom keeps an image panel's picture until it can make it again from its recipe.",
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/picture" }
+    }
+  },
+  "$defs": {
+    "document": {
+      "type": "object",
+      "required": ["schema", "kind", "title", "page", "pages"],
+      "properties": {
+        "schema": { "const": "darkroom/v1" },
+        "kind": { "enum": ["publication", "presentation", "poster", "report"] },
+        "title": { "type": "string", "maxLength": 255 },
+        "page": {
+          "description": "A presentation's or report's page, or the size a new figure or poster starts with.",
+          "$ref": "#/$defs/pageFormat"
+        },
+        "pages": {
+          "description": "The figures, slides or poster sheets, in order.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/page" }
+        },
+        "strip": {
+          "description": "The film strip: images and pictures collected before they are laid out.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/frame" }
+        },
+        "master": {
+          "description": "A presentation's slide master: items shown under every slide.",
+          "$ref": "#/$defs/page"
+        },
+        "palette": { "type": "array", "items": { "type": "object" } },
+        "journal": { "type": "string" },
+        "theme": { "type": "string" },
+        "textStyles": { "type": "array", "items": { "type": "object" } },
+        "layouts": { "description": "The saved layouts its pages were made from.", "type": "array", "items": { "type": "object" } },
+        "autoTitle": { "const": true }
+      }
+    },
+    "pageFormat": {
+      "oneOf": [
+        { "enum": ["16:9", "A4"] },
+        {
+          "type": "object",
+          "required": ["widthMm", "heightMm"],
+          "properties": {
+            "widthMm": { "type": "number", "exclusiveMinimum": 0 },
+            "heightMm": { "type": "number", "exclusiveMinimum": 0 },
+            "poster": { "const": true }
+          }
+        }
+      ]
+    },
+    "page": {
+      "type": "object",
+      "required": ["id", "layoutId", "panels"],
+      "properties": {
+        "id": { "type": "string" },
+        "layoutId": { "type": "string" },
+        "panels": { "type": "array", "items": { "$ref": "#/$defs/panel" } },
+        "format": { "$ref": "#/$defs/pageFormat" },
+        "legend": { "description": "A figure's legend, for the manuscript.", "type": "string" },
+        "notes": { "description": "A slide's speaker notes or a poster's notes.", "type": "string" },
+        "margin": { "type": "number" },
+        "columns": { "type": "integer" },
+        "groups": { "type": "array", "items": { "type": "object" } },
+        "guides": { "type": "object" },
+        "hideMaster": { "type": "boolean" }
+      }
+    },
+    "panel": {
+      "description": "One object on a page: an image, a picture, a text, a key, a facts table, a placeholder. Its box is in page units.",
+      "type": "object",
+      "required": ["id", "type", "x", "y", "w", "h", "z"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "type": "string" },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "w": { "type": "number" },
+        "h": { "type": "number" },
+        "z": { "type": "number" },
+        "spec": {
+          "description": "What the panel shows. An image panel's holds its recipe (view/v1) in `recipe`.",
+          "type": ["object", "null"],
+          "properties": {
+            "recipe": { "$ref": "#/$defs/recipe" }
+          }
+        },
+        "render": {
+          "description": "The picture Darkroom made last, by its key in the browser that made it. Another browser makes it again.",
+          "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/render" }]
+        },
+        "rotation": { "type": "number", "minimum": 0, "exclusiveMaximum": 360 },
+        "locked": { "type": "boolean" },
+        "hidden": { "type": "boolean" }
+      }
+    },
+    "frame": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string" },
+        "recipe": { "$ref": "#/$defs/recipe" },
+        "picture": { "type": "object", "required": ["assetKey", "name", "type"] },
+        "thumbnailKey": { "type": ["string", "null"] },
+        "addedAt": { "type": "string" }
+      }
+    },
+    "recipe": {
+      "description": "A panel recipe, view/v1: where the image is, what part of it and how it looks. Full schema: https://find-nuclei.github.io/schemas/view/v1.json.",
+      "type": "object",
+      "required": ["schema", "source"],
+      "properties": {
+        "schema": { "const": "view/v1" },
+        "source": {
+          "type": "object",
+          "required": ["kind"],
+          "properties": {
+            "kind": { "enum": ["local", "url", "run-field", "platform-image"] },
+            "url": { "description": "An address the viewer opens: https, s3:// or http.", "type": "string" },
+            "name": { "description": "A local file's name. The file itself stays on the computer it came from.", "type": "string" }
+          }
+        },
+        "look": {
+          "type": "object",
+          "properties": {
+            "masks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": { "$ref": "#/$defs/maskSource" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "maskSource": {
+      "description": "Where a mask from outside the image is read, so the panel finds it wherever the file opens: an analysis run's address (run) or a label store's address (url), https or s3:// as the viewer opened it, or a label folder on the computer that saved the file (local, by its name only). name is the mask's name there. Absent or null for the image's own masks.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["kind", "url", "name"],
+          "properties": { "kind": { "enum": ["run", "url"] }, "url": { "type": "string" }, "name": { "type": "string" } }
+        },
+        {
+          "type": "object",
+          "required": ["kind", "folder", "name"],
+          "properties": { "kind": { "const": "local" }, "folder": { "type": "string" }, "name": { "type": "string" } }
+        }
+      ]
+    },
+    "render": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "assetKey": { "type": "string" },
+        "width": { "type": "number", "exclusiveMinimum": 0 },
+        "height": { "type": "number", "exclusiveMinimum": 0 },
+        "renderedAt": { "type": "string" },
+        "picture": { "type": "string" },
+        "box": { "type": "object" },
+        "facts": { "type": "object" }
+      }
+    },
+    "picture": {
+      "type": "object",
+      "required": ["url", "type"],
+      "properties": {
+        "url": {
+          "description": "A data URL of the picture's own type (data:<type>;base64,...), or an address relative to the file's own, or on the same origin.",
+          "type": "string"
+        },
+        "type": { "enum": ["image/webp", "image/png", "image/jpeg", "image/svg+xml"] },
+        "render": {
+          "description": "An image panel's picture's facts, as in its render, without assetKey. Absent for a picture panel's own file.",
+          "$ref": "#/$defs/render"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "source": "bbbc013/BBBC013.zarr.analytics/0b1e47a7-stardist-cellpose/cells",
+  "fits": {
+    "Wortmannin": {
+      "compound": "Wortmannin",
+      "wells": 36,
+      "model": "share = bottom + (top - bottom) / (1 + 10^((logEC50 - log10 dose) * hill)), dose in uM",
+      "fit": {
+        "bottom_pct": 7.97992540938286,
+        "top_pct": 85.66483968213676,
+        "log10_ec50_uM": -1.812933323893364,
+        "ec50_uM": 0.015383908073284996,
+        "hill": 6.761788837751912
+      },
+      "ci95_bootstrap": {
+        "method": "2000 resamples of the wells within each dose (percentile interval), seed 20261204",
+        "failed_fits": 0,
+        "bottom_pct": [
+          6.083575670232313,
+          9.709113198881639
+        ],
+        "top_pct": [
+          82.31657703815787,
+          89.1859219191795
+        ],
+        "ec50_uM": [
+          0.0136700808217035,
+          0.016854913693366187
+        ],
+        "hill": [
+          4.482843957396914,
+          25.57544410898184
+        ]
+      },
+      "residuals": {
+        "rmse_pct": 7.098950025029675,
+        "r_squared": 0.9634716430555036,
+        "max_abs_pct": 22.414417379583597
+      },
+      "checks": {
+        "ec50_inside_doses": true,
+        "ec50_interval_inside_doses": true,
+        "bottom_reached": true,
+        "top_reached": true,
+        "hill_at_bound_in_bootstraps_pct": 0.0
+      },
+      "good": true,
+      "residual_per_well_pct": {
+        "A03": 9.573,
+        "A04": -3.25,
+        "A05": 2.478,
+        "A06": -1.157,
+        "A07": -22.414,
+        "A08": -0.32,
+        "A09": 4.76,
+        "A10": -11.038,
+        "A11": -11.341,
+        "B03": 2.626,
+        "B04": -2.924,
+        "B05": -2.009,
+        "B06": 3.973,
+        "B07": -1.134,
+        "B08": 4.378,
+        "B09": 2.198,
+        "B10": 9.73,
+        "B11": -3.275,
+        "C03": -3.19,
+        "C04": -4.047,
+        "C05": -0.295,
+        "C06": -1.723,
+        "C07": 12.814,
+        "C08": -1.242,
+        "C09": -6.898,
+        "C10": 5.908,
+        "C11": 3.085,
+        "D03": -4.23,
+        "D04": -2.284,
+        "D05": 2.192,
+        "D06": 4.48,
+        "D07": 10.279,
+        "D08": 4.336,
+        "D09": -13.784,
+        "D10": 3.809,
+        "D11": 9.933
+      },
+      "caption": "Wortmannin: EC50 0.0154 µM (95 % CI 0.0137 to 0.0169), Hill slope 6.8 (4.5 to 25.6)"
+    },
+    "LY294002": {
+      "compound": "LY294002",
+      "wells": 36,
+      "model": "share = bottom + (top - bottom) / (1 + 10^((logEC50 - log10 dose) * hill)), dose in uM",
+      "fit": {
+        "bottom_pct": 6.2254992530234485,
+        "top_pct": 90.32776046159199,
+        "log10_ec50_uM": 0.7723519446970057,
+        "ec50_uM": 5.920412197359125,
+        "hill": 4.072096022803753
+      },
+      "ci95_bootstrap": {
+        "method": "2000 resamples of the wells within each dose (percentile interval), seed 20261204",
+        "failed_fits": 0,
+        "bottom_pct": [
+          4.434107230493299,
+          8.070802198351096
+        ],
+        "top_pct": [
+          88.04264077528612,
+          92.60562877267776
+        ],
+        "ec50_uM": [
+          5.495197697573971,
+          6.325076835187171
+        ],
+        "hill": [
+          3.252202306246697,
+          5.602639060888704
+        ]
+      },
+      "residuals": {
+        "rmse_pct": 4.15108842823252,
+        "r_squared": 0.9885234697012574,
+        "max_abs_pct": 8.3987786210418
+      },
+      "checks": {
+        "ec50_inside_doses": true,
+        "ec50_interval_inside_doses": true,
+        "bottom_reached": true,
+        "top_reached": true,
+        "hill_at_bound_in_bootstraps_pct": 0.0
+      },
+      "good": true,
+      "residual_per_well_pct": {
+        "E03": -1.706,
+        "E04": -3.909,
+        "E05": -2.926,
+        "E06": 4.033,
+        "E07": -2.238,
+        "E08": -4.347,
+        "E09": -1.305,
+        "E10": 1.374,
+        "E11": 2.357,
+        "F03": 0.516,
+        "F04": -0.972,
+        "F05": 2.581,
+        "F06": 5.335,
+        "F07": -0.127,
+        "F08": -2.172,
+        "F09": -8.05,
+        "F10": 2.565,
+        "F11": 6.226,
+        "G03": 4.3,
+        "G04": -3.204,
+        "G05": 0.458,
+        "G06": -0.238,
+        "G07": 8.399,
+        "G08": 1.328,
+        "G09": 5.498,
+        "G10": 2.966,
+        "G11": -2.606,
+        "H03": -4.639,
+        "H04": 6.103,
+        "H05": 0.263,
+        "H06": -5.241,
+        "H07": -7.287,
+        "H08": 7.61,
+        "H09": -4.924,
+        "H10": -4.775,
+        "H11": -1.243
+      },
+      "caption": "LY294002: EC50 5.92 µM (95 % CI 5.50 to 6.33), Hill slope 4.1 (3.3 to 5.6)"
+    }
+  }
+}

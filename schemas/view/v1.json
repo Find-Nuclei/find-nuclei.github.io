@@ -452,6 +452,55 @@
                     "maxItems": 2
                   }
                 ]
+              },
+              "source": {
+                "description": "Where a mask from outside the image is read, so the panel finds it in any browser (2026-12-04): an analysis run's address (run), a label store's address (url), or a label folder on the computer it was added from (local, by its name). name is the mask's name there. Absent or null for the image's own masks.",
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "run",
+                          "url"
+                        ]
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "url",
+                      "name"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "const": "local"
+                      },
+                      "folder": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "folder",
+                      "name"
+                    ]
+                  }
+                ]
               }
             },
             "required": [

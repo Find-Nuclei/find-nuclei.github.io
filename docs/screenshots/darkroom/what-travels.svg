@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>What travels in a saved Darkroom file</title>
+  <rect x="0.5" y="0.5" width="759" height="359" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+
+  <!-- The file -->
+  <g transform="translate(24 28)">
+    <path d="M0 8 a8 8 0 0 1 8 -8 h170 l26 26 v262 a8 8 0 0 1 -8 8 h-188 a8 8 0 0 1 -8 -8 z" fill="#f0f6ff" stroke="#2563eb" stroke-width="2"/>
+    <path d="M178 0 v26 h26" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <text x="16" y="30" font-size="15" font-weight="700" fill="#1e3a8a">Your file (.json)</text>
+    <text x="16" y="50" font-size="12" fill="#3f3f46">always holds</text>
+    <g font-size="13" fill="#18181b">
+      <text x="16" y="80">• every page and its panels</text>
+      <text x="16" y="102">• texts, legends and notes</text>
+      <text x="16" y="124">• keys, marks and insets</text>
+      <text x="16" y="146">• the slide master</text>
+      <text x="16" y="176" font-weight="600">• each panel's settings:</text>
+      <text x="28" y="196">which image, which part,</text>
+      <text x="28" y="214">channels, masks, scale bar</text>
+      <text x="16" y="244">• the annotations of</text>
+      <text x="28" y="262">each panel</text>
+    </g>
+  </g>
+
+  <!-- Arrow to the other computer -->
+  <g stroke="#71717a" stroke-width="2" fill="none">
+    <path d="M244 176 H290"/><path d="M282 169 L291 176 L282 183"/>
+  </g>
+  <text x="267" y="160" font-size="11.5" fill="#52525b" text-anchor="middle">opened</text>
+  <text x="267" y="200" font-size="11.5" fill="#52525b" text-anchor="middle">elsewhere</text>
+
+  <!-- What each panel does there -->
+  <g transform="translate(306 28)">
+    <text x="0" y="16" font-size="15" font-weight="700" fill="#18181b">On another computer, a panel…</text>
+
+    <g transform="translate(0 40)">
+      <rect width="430" height="72" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+      <circle cx="26" cy="36" r="13" fill="#16a34a"/>
+      <path d="M19.5 36.5 l4.5 4.5 l8.5 -9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="30" font-size="13.5" font-weight="700" fill="#14532d">redraws everywhere</text>
+      <text x="50" y="50" font-size="12.5" fill="#3f3f46">when its image is on the web, at an https or s3 address</text>
+    </g>
+
+    <g transform="translate(0 124)">
+      <rect width="430" height="88" rx="8" fill="#fffbeb" stroke="#d97706"/>
+      <circle cx="26" cy="44" r="13" fill="#d97706"/>
+      <text x="26" y="49" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+      <text x="50" y="30" font-size="13.5" font-weight="700" fill="#78350f">redraws only where its image is</text>
+      <text x="50" y="50" font-size="12.5" fill="#3f3f46">a file, folder or zip on this computer, a server on it,</text>
+      <text x="50" y="68" font-size="12.5" fill="#3f3f46">or a plain http address. The Save dialog names each one.</text>
+    </g>
+
+    <g transform="translate(0 224)">
+      <rect width="430" height="72" rx="8" fill="#f4f4f5" stroke="#a1a1aa"/>
+      <circle cx="26" cy="36" r="13" fill="#52525b"/>
+      <rect x="19" y="30" width="14" height="11" rx="1.5" fill="none" stroke="#fff" stroke-width="2"/>
+      <circle cx="23.5" cy="34" r="1.6" fill="#fff"/>
+      <text x="50" y="30" font-size="13.5" font-weight="700" fill="#27272a">shows the picture it carried</text>
+      <text x="50" y="50" font-size="12.5" fill="#3f3f46">with Include pictures of panels from this computer on</text>
+    </g>
+  </g>
+</svg>

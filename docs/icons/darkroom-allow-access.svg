@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300"
+     role="img" aria-labelledby="title desc">
+  <title id="title">A panel that asks for access to its file</title>
+  <desc id="desc">The top right corner of an image panel on the page, its picture still shown. Above the
+  corner sits a note: "Allow access to the file. Tip: choose Allow on every visit, and your browser will
+  not ask again." The Allow button beside it is circled.</desc>
+
+  <!-- Reason: an illustration rather than a screenshot. The real note shows only after a browser restart, which
+       a scripted browser cannot do, and a drawing reads as a diagram, never as a capture of someone's own files.
+       The note is drawn as the editor draws it (find-nuclei-darkroom src/ui/editor/PanelView.tsx: white, 12 px
+       Arial, a soft shadow, right-aligned above the panel's top right corner, its button beside the words). -->
+
+  <defs>
+    <filter id="shadow" x="-5%" y="-30%" width="110%" height="170%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <clipPath id="picture"><rect x="250" y="96" width="470" height="190"/></clipPath>
+  </defs>
+
+  <style>
+    .stage { fill: #eef2f9; }
+    .page  { fill: #ffffff; stroke: #d4d4d8; stroke-width: 1; }
+    .note  { fill: #ffffff; fill-opacity: 0.94; }
+    .words { fill: #1F2328; font: 14px Arial, Helvetica, sans-serif; }
+    .btn   { fill: #ffffff; stroke: #c4c4cc; stroke-width: 1; }
+    .btntx { fill: #1F2328; font: 600 14px Arial, Helvetica, sans-serif; }
+    .ring  { fill: none; stroke: #2563eb; stroke-width: 2.5; }
+    .lead  { fill: #2563eb; font: 600 13px ui-sans-serif, system-ui, -apple-system, sans-serif; }
+  </style>
+
+  <!-- the grey canvas around the page, and the page -->
+  <rect class="stage" x="0" y="0" width="760" height="300" rx="10"/>
+  <rect class="page" x="40" y="66" width="700" height="226"/>
+
+  <!-- the panel: a stylised fluorescence picture, still shown under the note -->
+  <g clip-path="url(#picture)">
+    <rect x="250" y="96" width="470" height="190" fill="#0d1b2a"/>
+    <g fill="#e0457b" opacity="0.85">
+      <ellipse cx="290" cy="140" rx="22" ry="16"/><ellipse cx="350" cy="210" rx="26" ry="18"/>
+      <ellipse cx="420" cy="130" rx="20" ry="15"/><ellipse cx="480" cy="230" rx="24" ry="17"/>
+      <ellipse cx="545" cy="150" rx="23" ry="16"/><ellipse cx="610" cy="215" rx="25" ry="18"/>
+      <ellipse cx="680" cy="135" rx="21" ry="15"/><ellipse cx="700" cy="255" rx="18" ry="13"/>
+      <ellipse cx="275" cy="260" rx="17" ry="12"/>
+    </g>
+    <g fill="none" stroke="#4ade80" stroke-width="2" opacity="0.8">
+      <path d="M250 180 C300 160 330 190 390 172 S470 150 520 182 S640 200 720 170"/>
+      <path d="M250 110 C320 120 360 100 430 112 S560 130 620 108 S690 100 720 112"/>
+      <path d="M380 286 C400 250 440 240 470 200 S520 140 540 96"/>
+    </g>
+  </g>
+  <rect x="250" y="96" width="470" height="190" fill="none" stroke="#3f3f46" stroke-width="1"/>
+  <text x="262" y="118" fill="#ffffff" font="700 15px Arial, Helvetica, sans-serif" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15">B</text>
+
+  <!-- the note, right-aligned just above the panel's top right corner -->
+  <g filter="url(#shadow)">
+    <rect class="note" x="18" y="54" width="702" height="34" rx="4"/>
+  </g>
+  <text class="words" x="30" y="76">Allow access to the file. Tip: choose Allow on every visit, and your browser will not ask again.</text>
+  <rect class="btn" x="660" y="59" width="52" height="24" rx="4"/>
+  <text class="btntx" x="686" y="76" text-anchor="middle">Allow</text>
+
+  <!-- the button circled, with a short lead -->
+  <rect class="ring" x="652" y="51" width="68" height="40" rx="10"/>
+  <path d="M686 51 V30" stroke="#2563eb" stroke-width="1.8"/>
+  <text class="lead" x="744" y="22" text-anchor="end">Click Allow, then answer the browser</text>
+</svg>
