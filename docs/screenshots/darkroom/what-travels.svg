@@ -55,7 +55,7 @@
       <rect x="19" y="30" width="14" height="11" rx="1.5" fill="none" stroke="#fff" stroke-width="2"/>
       <circle cx="23.5" cy="34" r="1.6" fill="#fff"/>
       <text x="50" y="30" font-size="13.5" font-weight="700" fill="#27272a">shows the picture it carried</text>
-      <text x="50" y="50" font-size="12.5" fill="#3f3f46">with Include pictures of panels from this computer on</text>
+      <text x="50" y="50" font-size="12.5" fill="#3f3f46">with Include the panels’ pictures on</text>
     </g>
   </g>
 </svg>
