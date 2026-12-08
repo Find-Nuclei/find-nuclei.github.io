@@ -221,11 +221,43 @@
             font-size: var(--fn-font-size-sm, 0.875rem);
         }
     </style>
-  <script type="module" crossorigin src="./assets/index-BJwnyW70.js"></script>
+  <script type="module" crossorigin src="./assets/index-BINxy2Yk.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-DgqwDVhu.css">
 </head>
 <body>
-    <div id="root"></div>
+    <!--
+        Reason (owner, 2026-12-08): the words of the start page, in the page itself. Until then #root was empty
+        until the app drew it, so a search engine that runs the script late, and AI search crawlers that run none,
+        found a title and nothing else. The app replaces all of this when it starts.
+        Guarded by tests/index-static-landing.test.ts.
+    -->
+    <div id="root">
+        <style>
+            .fn-static { max-width: 720px; margin: 0 auto; padding: 72px 24px; color: #1f2937; line-height: 1.5; }
+            .fn-static h1 { font-size: 40px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
+            .fn-static h2 { font-size: 15px; font-weight: 700; margin: 24px 0 4px; }
+            .fn-static p { color: #4b5563; font-size: 15px; }
+            .fn-static a { color: #2e7d32; }
+            @media (prefers-color-scheme: dark) {
+                .fn-static { color: #f3f4f6; }
+                .fn-static p { color: #d1d5db; }
+                .fn-static a { color: #81c784; }
+            }
+        </style>
+        <main class="fn-static">
+            <h1>Your microscopy, in your browser</h1>
+            <p>Find Nuclei Viewer is a free bio-image viewer that runs in your web browser. Open microscopy images, high-content screening plates and whole slides from your computer or a link. Nothing to install, no upload, no account. A file from your disk is read on your computer and stays there.</p>
+            <p><a href="https://find-nuclei.github.io/docs/bio-image-viewer.html">What the viewer does</a>, <a href="https://find-nuclei.github.io/docs/getting-started.html">getting started</a> and <a href="https://find-nuclei.github.io/docs/guides/supported-formats.html">every supported format</a>.</p>
+            <h2>Microscopy images</h2>
+            <p><a href="https://find-nuclei.github.io/docs/guides/ome-zarr.html">OME-Zarr</a>, <a href="https://find-nuclei.github.io/docs/guides/ome-tiff.html">OME-TIFF</a>, <a href="https://find-nuclei.github.io/docs/guides/zeiss-czi.html">Zeiss CZI</a>, <a href="https://find-nuclei.github.io/docs/guides/zeiss-lsm.html">Zeiss LSM</a>, <a href="https://find-nuclei.github.io/docs/guides/leica-lif.html">Leica LIF</a>, <a href="https://find-nuclei.github.io/docs/guides/nikon-nd2.html">Nikon ND2</a>, <a href="https://find-nuclei.github.io/docs/guides/olympus-oir.html">Olympus OIR</a>, <a href="https://find-nuclei.github.io/docs/guides/tiff.html">TIFF from Fiji and ImageJ</a>, <a href="https://find-nuclei.github.io/docs/guides/photos.html">photos and screenshots</a>.</p>
+            <h2>High-content screening plates</h2>
+            <p><a href="https://find-nuclei.github.io/docs/guides/hcs-plates.html">OME-Zarr plates</a>, <a href="https://find-nuclei.github.io/docs/guides/opera-phenix-plates.html">Opera Phenix (Harmony)</a>, <a href="https://find-nuclei.github.io/docs/guides/yokogawa-plates.html">Yokogawa CellVoyager</a>, <a href="https://find-nuclei.github.io/docs/guides/imagexpress-plates.html">Molecular Devices ImageXpress</a>, and Zeiss CZI plates.</p>
+            <h2>Whole slides</h2>
+            <p><a href="https://find-nuclei.github.io/docs/guides/aperio-svs.html">Aperio SVS</a>, <a href="https://find-nuclei.github.io/docs/guides/hamamatsu-ndpi.html">Hamamatsu NDPI</a>, <a href="https://find-nuclei.github.io/docs/guides/olympus-vsi.html">Olympus VSI</a>, <a href="https://find-nuclei.github.io/docs/guides/ventana-bif.html">Roche Ventana BIF</a>, <a href="https://find-nuclei.github.io/docs/guides/leica-scn.html">Leica SCN</a>, <a href="https://find-nuclei.github.io/docs/guides/philips-tiff.html">Philips TIFF</a>, <a href="https://find-nuclei.github.io/docs/guides/akoya-qptiff.html">Akoya QPTIFF</a>, <a href="https://find-nuclei.github.io/docs/guides/mrxs.html">3DHISTECH MRXS</a>, <a href="https://find-nuclei.github.io/docs/guides/dicom-wsi.html">DICOM WSI</a>.</p>
+            <noscript><p>The viewer needs JavaScript to open images. Turn it on and reload this page.</p></noscript>
+        </main>
+    </div>
+    <!-- /root -->
 
 </body>
 </html>
