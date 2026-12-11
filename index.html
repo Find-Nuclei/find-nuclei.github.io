@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="fn-viewer" lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -140,7 +140,7 @@
       }
     </script>
     <style>
-        * {
+        *:where(.fn-viewer, .fn-viewer *) {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -159,13 +159,13 @@
             font-family: var(--fn-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif);
         }
 
-        #root {
+        #root:where(.fn-viewer, .fn-viewer *) {
             width: 100%;
             min-height: 100%;
         }
 
         /* Upgrade Modal Styles */
-        .fn-upgrade-modal-overlay {
+        .fn-upgrade-modal-overlay:where(.fn-viewer, .fn-viewer *) {
             position: fixed;
             top: 0;
             left: 0;
@@ -178,7 +178,7 @@
             z-index: 10000;
         }
 
-        .fn-upgrade-modal {
+        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) {
             background: white;
             padding: 2rem;
             border-radius: 12px;
@@ -187,27 +187,27 @@
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
         }
 
-        .fn-upgrade-modal h2 {
+        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) h2 {
             margin: 0 0 1rem 0;
             color: #333;
         }
 
-        .fn-upgrade-modal p {
+        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) p {
             margin: 0 0 1rem 0;
             color: #666;
             line-height: 1.6;
         }
 
-        .fn-upgrade-modal ul {
+        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) ul {
             margin: 0 0 1.5rem 1.5rem;
             color: #666;
         }
 
-        .fn-upgrade-modal li {
+        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) li {
             margin: 0.5rem 0;
         }
 
-        .fn-upgrade-actions {
+        .fn-upgrade-actions:where(.fn-viewer, .fn-viewer *) {
             display: flex;
             gap: 1rem;
             justify-content: flex-end;
@@ -215,14 +215,14 @@
 
         /* Reason: Upgrade modal buttons inherit from FindNucleiViewer.css
            design tokens. Only layout-specific overrides here. */
-        .fn-upgrade-actions .fn-btn-primary,
-        .fn-upgrade-actions .fn-btn-secondary {
+        .fn-upgrade-actions:where(.fn-viewer, .fn-viewer *) .fn-btn-primary,
+        .fn-upgrade-actions:where(.fn-viewer, .fn-viewer *) .fn-btn-secondary {
             padding: var(--fn-space-sm, 8px) var(--fn-space-lg, 24px);
             font-size: var(--fn-font-size-sm, 0.875rem);
         }
     </style>
-  <script type="module" crossorigin src="./assets/index-D_VABazI.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DgqwDVhu.css">
+  <script type="module" crossorigin src="./assets/index-DNc3qyJV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D1WVgpdJ.css">
 </head>
 <body>
     <!--
@@ -233,15 +233,15 @@
     -->
     <div id="root">
         <style>
-            .fn-static { max-width: 720px; margin: 0 auto; padding: 72px 24px; color: #1f2937; line-height: 1.5; }
-            .fn-static h1 { font-size: 40px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
-            .fn-static h2 { font-size: 15px; font-weight: 700; margin: 24px 0 4px; }
-            .fn-static p { color: #4b5563; font-size: 15px; }
-            .fn-static a { color: #2e7d32; }
+            .fn-static:where(.fn-viewer, .fn-viewer *) { max-width: 720px; margin: 0 auto; padding: 72px 24px; color: #1f2937; line-height: 1.5; }
+            .fn-static:where(.fn-viewer, .fn-viewer *) h1 { font-size: 40px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
+            .fn-static:where(.fn-viewer, .fn-viewer *) h2 { font-size: 15px; font-weight: 700; margin: 24px 0 4px; }
+            .fn-static:where(.fn-viewer, .fn-viewer *) p { color: #4b5563; font-size: 15px; }
+            .fn-static:where(.fn-viewer, .fn-viewer *) a { color: #2e7d32; }
             @media (prefers-color-scheme: dark) {
-                .fn-static { color: #f3f4f6; }
-                .fn-static p { color: #d1d5db; }
-                .fn-static a { color: #81c784; }
+                .fn-static:where(.fn-viewer, .fn-viewer *) { color: #f3f4f6; }
+                .fn-static:where(.fn-viewer, .fn-viewer *) p { color: #d1d5db; }
+                .fn-static:where(.fn-viewer, .fn-viewer *) a { color: #81c784; }
             }
         </style>
         <main class="fn-static">
