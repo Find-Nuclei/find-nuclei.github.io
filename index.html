@@ -139,13 +139,9 @@
         document.head.appendChild(fnTracker);
       }
     </script>
+    <!-- Reason (stage 4, 2026-12-11): the page's own rules only. The viewer's stylesheets, its reset included, come
+         from src/app/styles.js, the one list a host loads too (tests/package/stylesheet-list.test.ts). -->
     <style>
-        *:where(.fn-viewer, .fn-viewer *) {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         html, body {
             width: 100%;
             height: 100%;
@@ -164,65 +160,14 @@
             min-height: 100%;
         }
 
-        /* Upgrade Modal Styles */
-        .fn-upgrade-modal-overlay:where(.fn-viewer, .fn-viewer *) {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: rgba(0, 0, 0, 0.7);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 10000;
-        }
-
-        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            max-width: 500px;
-            width: 90%;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-        }
-
-        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) h2 {
-            margin: 0 0 1rem 0;
-            color: #333;
-        }
-
-        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) p {
-            margin: 0 0 1rem 0;
-            color: #666;
-            line-height: 1.6;
-        }
-
-        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) ul {
-            margin: 0 0 1.5rem 1.5rem;
-            color: #666;
-        }
-
-        .fn-upgrade-modal:where(.fn-viewer, .fn-viewer *) li {
-            margin: 0.5rem 0;
-        }
-
-        .fn-upgrade-actions:where(.fn-viewer, .fn-viewer *) {
-            display: flex;
-            gap: 1rem;
-            justify-content: flex-end;
-        }
-
-        /* Reason: Upgrade modal buttons inherit from FindNucleiViewer.css
-           design tokens. Only layout-specific overrides here. */
-        .fn-upgrade-actions:where(.fn-viewer, .fn-viewer *) .fn-btn-primary,
-        .fn-upgrade-actions:where(.fn-viewer, .fn-viewer *) .fn-btn-secondary {
-            padding: var(--fn-space-sm, 8px) var(--fn-space-lg, 24px);
-            font-size: var(--fn-font-size-sm, 0.875rem);
+        /* Reason: overscroll and the moment before React mounts show the page colour, not white. Moved from
+           landing-page.css (stage 4, 2026-12-11), which now goes to hosts too; the token is declared there. */
+        html {
+            background: var(--fn-landing-bg);
         }
     </style>
-  <script type="module" crossorigin src="./assets/index-D2Tpf_O5.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D1WVgpdJ.css">
+  <script type="module" crossorigin src="./assets/index-DbVRAXWb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bd6rGvgE.css">
 </head>
 <body>
     <!--
