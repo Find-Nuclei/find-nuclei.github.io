@@ -158,7 +158,8 @@
                 and how you closed it.
                 When you open a single file, from your computer or from a web address, the kind
                 of file it is, judged from the ending of its name, such as .czi, before the viewer reads it. That
-                includes kinds the viewer cannot open yet. If an open failed for a reason we did not expect, the kind of error
+                includes kinds the viewer cannot open yet. When an open of a folder fails, the kind of file the viewer
+                was reading in it when it stopped, in the same words, such as .mrxs. If an open failed for a reason we did not expect, the kind of error
                 your browser reported, such as a file that could not be read.
                 If the file uses a compression the viewer cannot read yet, which compression it
                 was, such as JPEG 2000.
@@ -167,6 +168,9 @@
                 or an error answer from the server.
                 When an image is too large to open, how large one plane of it is, in broad steps such as
                 1 to 2 GB, and whether its pixels are compressed. Never its exact size.
+                When an open fails, which step it stopped at: reading the file, reading the image's description,
+                putting the saved view together, making the image view, drawing the first picture, working out the
+                first contrast or showing the view. Never what the error said.
                 When a file looks damaged or ends early, which of the viewer's checks of the file's
                 structure refused it, such as its table of contents, the number of planes it holds, or one tile of
                 the image. Never
@@ -198,6 +202,8 @@
                 Make a figure, Send to or Light and Dark): which button, and whether it sat in the bar at the top,
                 in the menu of a phone, in the full screen menu or on the image itself. Nothing about the image, the link or
                 the picture.
+                After you choose Make a figure: that its dialog came up, and whether you closed it without
+                choosing anything. Never the documents it listed or their titles.
             </p>
             <p>
                 In Find Nuclei Darkroom it records that you opened Darkroom, once each time the page
