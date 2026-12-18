@@ -24,7 +24,7 @@ const ATTRS = [
   'id', 'url', 'image', 'z', 't', 'channels', 'labels',
   'x', 'y', 'zoom', 'width', 'height',
   'controls', 'theme', 'background', 'grayscale', 'invert', 'token',
-  'autoplay', 'fps',
+  'autoplay', 'fps', 'annotations', 'annotation-labels',
 ];
 
 let loading = null;
