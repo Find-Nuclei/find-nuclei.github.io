@@ -132,7 +132,7 @@
           },
           "kind": {
             "type": "string",
-            "description": "Render hint. Known values: classification, regression, embedding, annotation, custom. Unknown kinds still load as a raw column set."
+            "description": "Render hint. Known values: classification, regression, embedding, annotation, expression, custom. Unknown kinds still load as a raw column set. expression: gene values per cell, described by https://find-nuclei.github.io/schemas/expression/v1.json."
           },
           "fk": {
             "type": "string",

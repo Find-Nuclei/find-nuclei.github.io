@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://find-nuclei.github.io/schemas/expression/v1.json",
+  "title": "Find Nuclei expression table descriptor",
+  "description": "Describes a bundle's expression table (extendedMeasurements kind \"expression\"): gene values per cell, stored gene-major as one row per non-zero value. Unstable.",
+  "type": "object",
+  "required": [
+    "version",
+    "kind",
+    "layout",
+    "values",
+    "genes"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "const": 1,
+      "description": "Schema version. Additive changes stay at 1."
+    },
+    "kind": {
+      "const": "expression",
+      "description": "Matches extendedMeasurements.<id>.kind in the bundle manifest."
+    },
+    "layout": {
+      "const": "gene-major",
+      "description": "The table has columns gene (int32, index into genes), object_id (int64, joins measurements) and value (float32): one row per non-zero value, sorted by gene then object_id. A missing (gene, object_id) pair is 0. A row group holds whole genes, so a reader finds one gene's row group from the min and max statistics of the gene column and reads only that."
+    },
+    "values": {
+      "enum": [
+        "counts",
+        "X as stored"
+      ],
+      "description": "\"counts\": raw counts. \"X as stored\": the table's X, which may be normalised."
+    },
+    "source": {
+      "type": "string",
+      "description": "Where the values came from, such as layers/counts, raw/X or X."
+    },
+    "nonzero": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Rows in the table."
+    },
+    "genes": {
+      "type": "array",
+      "description": "The genes, in the order the gene column's index refers to.",
+      "items": {
+        "type": "object",
+        "required": [
+          "column",
+          "name"
+        ],
+        "properties": {
+          "column": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Unique display name."
+          },
+          "id": {
+            "type": "string",
+            "description": "The gene's id as the source stores it."
+          },
+          "name": {
+            "type": "string",
+            "description": "The gene's name as the source stores it."
+          },
+          "featureType": {
+            "type": "string",
+            "description": "Gene Expression, Negative Control Probe, and so on."
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
