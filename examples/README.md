@@ -10,6 +10,7 @@ store with relative paths, so the two must stay siblings.
 | Folder | Dataset | Results | Licence |
 |---|---|---|---|
 | [`bbbc013/`](bbbc013/) | BBBC013, 96-well plate, U2OS FKHR-GFP translocation | Nuclei, cells, cytoplasm, measurements | CC BY 3.0 |
+| [`holiday/`](holiday/) | Two synthetic pictures: a four-channel Christmas tree and a fireworks time-lapse | None | CC0 |
 | [`formats/`](formats/) | One small file per format, linked from the format guides | None | Per file, see its README |
 
 Open in the viewer:

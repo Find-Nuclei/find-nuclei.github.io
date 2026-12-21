@@ -1,0 +1,1 @@
+{"zarr_format": 2, "shape": [36, 3, 768, 768], "chunks": [1, 1, 256, 256], "dtype": "<u2", "compressor": {"id": "zlib", "level": 6}, "fill_value": 0, "order": "C", "filters": null, "dimension_separator": "/"}

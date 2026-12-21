@@ -1,0 +1,142 @@
+{
+ "multiscales": [
+  {
+   "version": "0.4",
+   "name": "Christmas tree",
+   "axes": [
+    {
+     "name": "c",
+     "type": "channel"
+    },
+    {
+     "name": "y",
+     "type": "space"
+    },
+    {
+     "name": "x",
+     "type": "space"
+    }
+   ],
+   "datasets": [
+    {
+     "path": "0",
+     "coordinateTransformations": [
+      {
+       "type": "scale",
+       "scale": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "path": "1",
+     "coordinateTransformations": [
+      {
+       "type": "scale",
+       "scale": [
+        1.0,
+        2.0,
+        2.0
+       ]
+      }
+     ]
+    },
+    {
+     "path": "2",
+     "coordinateTransformations": [
+      {
+       "type": "scale",
+       "scale": [
+        1.0,
+        4.0,
+        4.0
+       ]
+      }
+     ]
+    },
+    {
+     "path": "3",
+     "coordinateTransformations": [
+      {
+       "type": "scale",
+       "scale": [
+        1.0,
+        8.0,
+        8.0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "omero": {
+  "name": "Christmas tree",
+  "channels": [
+   {
+    "label": "Fir-GFP",
+    "color": "00FF00",
+    "active": true,
+    "coefficient": 1,
+    "family": "linear",
+    "inverted": false,
+    "window": {
+     "min": 0,
+     "max": 65535,
+     "start": 150,
+     "end": 3200
+    }
+   },
+   {
+    "label": "Light-mCherry",
+    "color": "FF0000",
+    "active": true,
+    "coefficient": 1,
+    "family": "linear",
+    "inverted": false,
+    "window": {
+     "min": 0,
+     "max": 65535,
+     "start": 150,
+     "end": 9000
+    }
+   },
+   {
+    "label": "Bauble-BFP",
+    "color": "0060FF",
+    "active": true,
+    "coefficient": 1,
+    "family": "linear",
+    "inverted": false,
+    "window": {
+     "min": 0,
+     "max": 65535,
+     "start": 150,
+     "end": 6500
+    }
+   },
+   {
+    "label": "Star-YFP",
+    "color": "FFD000",
+    "active": true,
+    "coefficient": 1,
+    "family": "linear",
+    "inverted": false,
+    "window": {
+     "min": 0,
+     "max": 65535,
+     "start": 150,
+     "end": 9000
+    }
+   }
+  ],
+  "rdefs": {
+   "model": "color",
+   "defaultT": 0,
+   "defaultZ": 0
+  }
+ }
+}
