@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://find-nuclei.github.io/schemas/slide-index/v2.json",
+  "title": "Find Nuclei slide index (v2): a set of files",
+  "description": "A JSON file that lists the files of one image saved as several files (3DHISTECH MRXS, DICOM whole-slide, Olympus VSI, Leica XLEF, a split Olympus OIR, an OME-TIFF saved as several files) and holds their structure as byte ranges of the originals, which stay untouched. The files sit beside the index at the paths it names; a reader never lists the folder. Opening the index in the Find Nuclei viewer opens the image without reading its structure from each file. Version 1 is the index of one file: https://find-nuclei.github.io/schemas/slide-index/v1.json",
+  "x-stability": "unstable",
+  "x-stability-note": "UNSTABLE: this format is published for transparency and tooling, not as a stable contract. It is still converging alongside the Find Nuclei platform and may change without preserving backward compatibility until that ships. Pin a copy rather than assuming an index that validates today will validate later.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "format",
+    "version",
+    "source",
+    "main",
+    "files",
+    "ranges",
+    "created",
+    "generator"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "const": "https://find-nuclei.github.io/schemas/slide-index/v2.json"
+    },
+    "format": {
+      "const": "find-nuclei-slide-index"
+    },
+    "version": {
+      "const": 2
+    },
+    "source": {
+      "type": "object",
+      "description": "The set: the address of the folder that holds its files, and its name.",
+      "required": [
+        "url",
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https?://",
+          "description": "The folder's address, ending in /. Each file is read at this address plus its path, by HTTP Range."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The set's name, for example the slide's name without its extension."
+        }
+      }
+    },
+    "main": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "The path of the file the reader starts from (the .mrxs, .vsi, .xlef, .oir or first .ome.tif). Must be one of the files. Null for DICOM, whose files are read as a whole."
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Every file the reader uses, each at most once. A range names its file by its position in this list.",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "size",
+          "etag",
+          "lastModified"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*//)(?!.*/$)(?!(.*/)?\\.{1,2}(/|$))[^\\\\\\u0000-\\u001f\\u007f]+$",
+            "description": "Relative to the folder, / separated: no leading /, no empty, . or .. segment, no backslash, no control character, at most 1024 bytes in UTF-8."
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "The file's size in bytes."
+          },
+          "etag": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The host's ETag header when the index was written, exactly as sent, quotes included."
+          },
+          "lastModified": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The host's Last-Modified header when the index was written, exactly as sent."
+          }
+        }
+      }
+    },
+    "ranges": {
+      "type": "array",
+      "description": "Byte ranges of the files. Within one file, ascending by offset and not overlapping. Each is the file's bytes at that place, base64 encoded. A reader uses a file's ranges only while the file still has the version the index names; otherwise it reads the file as usual.",
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "offset",
+          "length",
+          "data"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "The position of the range's file in files."
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "length": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "data": {
+            "type": "string",
+            "contentEncoding": "base64",
+            "description": "The bytes from offset to offset + length, base64 (RFC 4648, with padding)."
+          }
+        }
+      }
+    },
+    "created": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the index was written."
+    },
+    "generator": {
+      "type": "string",
+      "description": "What wrote it, for example \"find-nuclei-viewer build-slide-index\"."
+    },
+    "colorLut": {
+      "type": "object",
+      "description": "Optional. The slide's scanner colour profile (ICC) baked to an sRGB lookup table. The viewer writes it when the profile is too large to be among the ranges (past 1 MB); the platform writes it at import for every slide that has a profile. A reader that opens the slide from the index draws with it, with no download of the profile. A reader that does not know it ignores it.",
+      "required": [
+        "profileId",
+        "description",
+        "size",
+        "data"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "profileId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{32}$",
+          "description": "The profile ID (an MD5, bytes 84 to 99 of the profile header) in hex; null when the profile leaves it zero."
+        },
+        "description": {
+          "type": "string",
+          "description": "The profile's name, as its description tag gives it."
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 65,
+          "description": "Grid points per axis of device RGB; the viewer bakes 33."
+        },
+        "data": {
+          "type": "string",
+          "contentEncoding": "base64",
+          "description": "RGBA, size * size * size * 4 bytes, base64 (RFC 4648, with padding): a 2D atlas size * size wide and size high, the blue slices side by side, red along x within a slice, green along y. Each texel is the sRGB colour of that device RGB, alpha 255."
+        }
+      }
+    },
+    "colorLutV2": {
+      "type": "object",
+      "description": "Optional. The same table with its nodes spaced for profiles that bend sharply in the shadows: node i on each axis stands for device value (i / (size - 1)) squared, so a reader takes the square root of each device value before finding its place in the grid. Written instead of colorLut for such a profile. A reader that knows it takes it before colorLut; a reader that does not ignores it and opens the slide without a table.",
+      "required": [
+        "profileId",
+        "description",
+        "size",
+        "spacing",
+        "data"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "profileId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{32}$",
+          "description": "The profile ID (an MD5, bytes 84 to 99 of the profile header) in hex; null when the profile leaves it zero."
+        },
+        "description": {
+          "type": "string",
+          "description": "The profile's name, as its description tag gives it."
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 65,
+          "description": "Grid points per axis of device RGB; the viewer bakes 33."
+        },
+        "spacing": {
+          "type": "string",
+          "enum": [
+            "sqrt"
+          ],
+          "description": "How the nodes are spaced. Only sqrt is defined."
+        },
+        "data": {
+          "type": "string",
+          "contentEncoding": "base64",
+          "description": "RGBA, size * size * size * 4 bytes, base64 (RFC 4648, with padding): a 2D atlas size * size wide and size high, the blue slices side by side, red along x within a slice, green along y. Each texel is the sRGB colour of that device RGB, alpha 255."
+        }
+      }
+    }
+  }
+}
