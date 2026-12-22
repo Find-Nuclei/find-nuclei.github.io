@@ -43,9 +43,19 @@
       "minimum": 0,
       "description": "Rows in the table."
     },
+    "feature": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What one entry of genes is, singular, as a reader sees it: Gene, Protein, Compound, Element. Gene when absent."
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The unit of the values, as printed on the colour bar: mg/kg, %. Absent for counts and for values without a unit."
+    },
     "genes": {
       "type": "array",
-      "description": "The genes, in the order the gene column's index refers to.",
+      "description": "The genes, or whatever feature names, in the order the gene column's index refers to.",
       "items": {
         "type": "object",
         "required": [
