@@ -11,6 +11,9 @@ out the highest resolution, which is too large for this host.
 | `Convalaria_LambdaScan.lif` | Leica LIF | [Zenodo 14976703](https://zenodo.org/records/14976703) | Maria Manuela Azevedo | CC BY 4.0 |
 | `HE_002.nd2` | Nikon ND2 | [Zenodo 12734440](https://zenodo.org/records/12734440) | George Campbell | CC BY 4.0 |
 | `497_c1_wt_20w_x60.oir` | Olympus OIR | [Zenodo 20758452](https://zenodo.org/records/20758452) | Thabault et al. | CC BY 4.0 |
+| `HeLa_H2BmCherry_GFPtubulin_Mitotracker.ims` | Imaris IMS | [Zenodo 4449687](https://zenodo.org/records/4449687) | Romain Guiet | CC BY 4.0 |
+| `LAMP1-RAB5-FLAG-CoxIV-60s.scn` | Bio-Rad Image Lab | [Zenodo 13882568](https://zenodo.org/records/13882568) (`Fig. 1C iN lysoIP endoIP_PNS eluate_LAMP1 RAB5 FLAG CoxIV_60.000s.scn`, renamed) | Frances Hundley, Miguel Gonzalez-Lozano, Aslan Cook | CC BY 4.0 |
+| `EMSA-Cy5.gel` | Typhoon GEL | [Zenodo 15688057](https://zenodo.org/records/15688057) (`Figure 2C EMSA d1.gel`, renamed) | Stéphane Marcand | CC BY 4.0 |
 | `metadataTest_01.zip` | Olympus VSI | [Zenodo 17590655](https://zenodo.org/records/17590655) | Aafke Gros | CC BY 4.0 |
 | `DataG-Fig1K_confocal.tif` | TIFF, Fiji | [Zenodo 15194428](https://zenodo.org/records/15194428) | Christine Strullu-Derrien et al. | CC BY 4.0 |
 | `venus-stack.ome.tif` | OME-TIFF | [OME sample images](https://downloads.openmicroscopy.org/images/Olympus-OIR/etienne/) (`venus stack.ome.tif`) | Étienne Labrie-Dion | CC BY 4.0 |
