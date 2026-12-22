@@ -118,10 +118,45 @@
     },
     {
       "action": "./",
-      "name": "Leica SCN file",
+      "name": "Leica SCN or Bio-Rad Image Lab file",
       "accept": {
         "application/octet-stream": [
-          ".scn"
+          ".scn",
+          ".mscn"
+        ]
+      },
+      "icons": [
+        {
+          "src": "./logo192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    },
+    {
+      "action": "./",
+      "name": "Typhoon or Storm gel scan",
+      "accept": {
+        "application/octet-stream": [
+          ".gel"
+        ]
+      },
+      "icons": [
+        {
+          "src": "./logo192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ],
+      "launch_type": "single-client"
+    },
+    {
+      "action": "./",
+      "name": "Imaris file",
+      "accept": {
+        "application/octet-stream": [
+          ".ims"
         ]
       },
       "icons": [
