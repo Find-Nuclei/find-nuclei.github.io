@@ -91,7 +91,7 @@
     <div class="legal-container">
         <div class="legal-header">
             <h1>Privacy Policy</h1>
-            <p>Effective: December 17, 2026</p>
+            <p>Effective: December 23, 2026</p>
         </div>
         <div class="legal-body">
             <h2>1. Overview</h2>
@@ -157,7 +157,8 @@
                 its changes you looked at and which ones, by their place in its list, which changes you opened a guide or an example from,
                 and how you closed it.
                 When you open a single file, from your computer or from a web address, the kind
-                of file it is, judged from the ending of its name, such as .czi, before the viewer reads it. That
+                of file it is, judged from the ending of its name, such as .czi, before the viewer reads it, or from
+                its first bytes when its name has no ending. That
                 includes kinds the viewer cannot open yet. When an open of a folder fails, the kind of file the viewer
                 was reading in it when it stopped, in the same words, such as .mrxs. If an open failed for a reason we did not expect, the kind of error
                 your browser reported, such as a file that could not be read.
@@ -182,7 +183,9 @@
                 a join between two tiles that the scanner did not confirm. When an image stores its
                 pixels in a type the viewer does not read yet, which type, such as 64-bit numbers.
                 When a folder reaches the viewer without the files whose names start with a dot, which
-                an OME-Zarr 0.4 dataset keeps its description in, that this was why.
+                an OME-Zarr 0.4 dataset keeps its description in, that this was why. When a folder holds no image
+                the viewer opens, what it was, from a fixed list: empty, one part of an OME-Zarr image, Zarr data
+                that is not an image, masks alone, images that would not open, or anything else. Never its name or what is in it.
                 When a file is not the kind its name says, what kind of file it starts like, such
                 as an empty file, a web page or a zip. Only a word from our list is sent, never a
                 byte of the file.
