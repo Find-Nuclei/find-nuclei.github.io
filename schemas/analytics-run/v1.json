@@ -50,6 +50,36 @@
         "additionalProperties": true
       }
     },
+    "points": {
+      "type": "array",
+      "description": "The image's single transcripts: one folder each, with a points.json (schemas/points/v1.json) and its table. A reader takes the first one that lists the open image.",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "images"
+        ],
+        "properties": {
+          "path": {
+            "$ref": "#/$defs/strictRelativePath",
+            "description": "Folder of the points, relative to the run."
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The images of the store the points lie on, by name."
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "How many points there are."
+          }
+        },
+        "additionalProperties": true
+      }
+    },
     "producer": {
       "$ref": "#/$defs/producer"
     },

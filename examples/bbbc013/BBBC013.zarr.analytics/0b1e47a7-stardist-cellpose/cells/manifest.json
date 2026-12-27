@@ -80,7 +80,7 @@
       "fk": "object_id",
       "joinTo": "measurements.parquet",
       "producer": "find-nuclei-analysis",
-      "generatedAt": "2026-04-23T06:57:57.813313+00:00"
+      "generatedAt": "2026-12-23T21:20:49.847197+00:00"
     }
   }
 }

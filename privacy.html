@@ -91,7 +91,7 @@
     <div class="legal-container">
         <div class="legal-header">
             <h1>Privacy Policy</h1>
-            <p>Effective: December 26, 2026</p>
+            <p>Effective: December 27, 2026</p>
         </div>
         <div class="legal-body">
             <h2>1. Overview</h2>
@@ -136,7 +136,8 @@
                 Alongside that: whether the file was one of our examples or your own, whether it
                 came from your computer or from a web address, whether it was a plate or a single
                 image, which button or link you used to open it (including a thumbnail in the strip of a project's images under an open image, a card in the row of images you opened last, an example opened from the What's new window, or an example opened from the start page while your library is empty), which kind of file it was
-                (OME-ZARR, an Opera Phenix / Harmony plate, a Yokogawa CellVoyager plate, a Molecular Devices ImageXpress plate, a Zeiss CZI or LSM file, a Leica LIF or LOF file or XLEF folder, a Nikon ND2 file, an Olympus VSI or OIR file, an Imaris file, a gel or blot from Bio-Rad Image Lab or a gel scanner, OME-TIFF, a TIFF or ImageJ TIFF file, a JPEG or PNG picture, or a slide from
+                (OME-ZARR, a SpatialData store, a 10x Genomics Xenium, Visium or Visium HD run, a STOmics Stereo-seq run,
+                an Opera Phenix / Harmony plate, a Yokogawa CellVoyager plate, a Molecular Devices ImageXpress plate, a Zeiss CZI or LSM file, a Leica LIF or LOF file or XLEF folder, a Nikon ND2 file, an Olympus VSI or OIR file, an Imaris file, a gel or blot from Bio-Rad Image Lab or a gel scanner, OME-TIFF, a TIFF or ImageJ TIFF file, a JPEG or PNG picture, or a slide from
                 Aperio, Leica, Philips, Hamamatsu, DICOM, 3DHISTECH, Roche Ventana or Akoya), and
                 which version of the viewer you were running, and how the viewer page was loaded:
                 fresh or in a new tab, reloaded, or with the Back or Forward button. For an OME-ZARR file, the version of
@@ -171,7 +172,10 @@
                 1 to 2 GB, and whether its pixels are compressed. Never its exact size.
                 When an open fails, which step it stopped at: reading the file, reading the image's description,
                 putting the saved view together, making the image view, drawing the first picture, working out the
-                first contrast or showing the view. Never what the error said.
+                first contrast, showing the view or reading the cells of spatial data. Never what the error said.
+                When spatial data does not open, or its image opens and its cells cannot be read: which kind of
+                data it was, from a fixed list such as Xenium or Visium, and the same short reason as when an open
+                fails. Never the name of the folder or a file.
                 When a file looks damaged or ends early, which of the viewer's checks of the file's
                 structure refused it, such as its table of contents, the number of planes it holds, or one tile of
                 the image. Never
@@ -207,6 +211,17 @@
                 in the menu of a phone, in full screen, on the image itself, by the gallery or on the map of a plate.
                 Opening an image or a well beside another one counts as Compare. Nothing about the image, the link or
                 the picture.
+                When you open a mask's card, or make a filter or a phenotype: which of these it was, whether it
+                was on a gene or on a measurement, and which part of the viewer you used, such as the mask's row,
+                Color by Gene on the image or a name in the legend. When you open the 2D plot or the UMAP in a
+                phenotype: which of the two. When you color a mask by a gene or a measurement you pick: which of
+                the two it was, and where you picked it. When you turn on single transcripts, or lay an H&amp;E
+                image over the cells: that you did. Never the name of a gene, a measurement, a mask or an image,
+                never a value, and never what you drew.
+                When the first steps card shows on your image, and when you use its button, open its guide or its
+                film, close it, ask not to see it again or open it from the Help menu: which of these, and which
+                kind of data the card is for, from a fixed list such as Xenium or Visium. Never the name of the
+                data or anything in it.
                 After you choose Make a figure: that its dialog came up, and whether you closed it without
                 choosing anything. Never the documents it listed or their titles.
             </p>
@@ -229,7 +244,7 @@
                 error your browser reported, such as its storage being full, or why a picture could not be
                 made, such as part of the image not arriving. Each kind is recorded once
                 each time the page loads. The first time you use one of Darkroom's tools in a document,
-                such as grouping panels or a scale bar, which tool it was. Saving a document as a file,
+                such as grouping panels, a scale bar or a chart, which tool it was. Saving a document as a file,
                 opening one from a file and opening one from a link each count as such a tool: that you
                 did it, never the file's name, the link or what the file holds. Never a document's title,
                 its text, a file's name or what your images show.
@@ -293,7 +308,7 @@
                     </tr>
                     <tr>
                         <td>localStorage</td>
-                        <td>UI preferences (e.g., welcome modal dismissed, storage notice)</td>
+                        <td>UI preferences (e.g., welcome modal dismissed, storage notice, the first steps cards you asked not to see again)</td>
                         <td>Remember small UI choices across sessions</td>
                     </tr>
                     <tr>

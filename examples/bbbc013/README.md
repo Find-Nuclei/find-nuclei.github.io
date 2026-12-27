@@ -20,6 +20,10 @@ Two inhibitors, Wortmannin (rows A to D) and LY294002 (rows E to H), run as
   - `cytoplasm/`: 15,272 cytoplasm regions, each cell minus its nucleus.
   - Each folder holds its masks (`labels/`), per-object measurements
     (`measurements.parquet`), well and plate summaries and histograms.
+  - Each folder also holds a phenotype class per object: negative, positive or
+    excluded. A logistic classifier trained on the 16 control wells gives them.
+    For the cells it reads each cell with its nucleus and cytoplasm (updated
+    2026-12-23). `phenotype.json` lists what it was trained on.
 
 The masks and measurements are our output, made with the Find Nuclei Analysis
 Tool. They are not part of the original collection.

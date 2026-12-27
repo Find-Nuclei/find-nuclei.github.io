@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://find-nuclei.github.io/schemas/points/v1.json",
+  "title": "Find Nuclei points descriptor",
+  "description": "Describes a run's single transcripts: a table of places and genes, cut into square tiles at several densities so a viewer reads only what is on screen. Unstable.",
+  "type": "object",
+  "required": [
+    "version",
+    "kind",
+    "path",
+    "size",
+    "genes",
+    "levels"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "const": 1,
+      "description": "Schema version. Additive changes stay at 1."
+    },
+    "kind": {
+      "const": "points"
+    },
+    "path": {
+      "type": "string",
+      "description": "The table, beside this file: Parquet with columns x and y (float32, in the image's level-0 pixels) and gene (int32, index into genes). It holds every level, one after the other, tile by tile; each tile is one row group."
+    },
+    "source": {
+      "type": "string",
+      "description": "The element the points came from, such as points/transcripts."
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Points in level 0: all that were kept."
+    },
+    "minQuality": {
+      "type": "number",
+      "description": "The least quality score kept. Absent when the source gives none."
+    },
+    "size": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "The width to draw a point with, in the image's level-0 pixels."
+    },
+    "genes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Gene names. Controls and empty codewords are left out."
+    },
+    "levels": {
+      "type": "array",
+      "minItems": 1,
+      "description": "The densest first. Level 0 holds every point.",
+      "items": {
+        "type": "object",
+        "required": [
+          "every",
+          "origin",
+          "side",
+          "tiles"
+        ],
+        "properties": {
+          "every": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The level holds one in this many of all points."
+          },
+          "origin": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2,
+            "description": "The left and top edge of tile (0, 0), in pixels."
+          },
+          "side": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "A tile's width and height, in pixels."
+          },
+          "tiles": {
+            "type": "array",
+            "description": "The tiles that hold points: column, row, the first row in the table, the number of points.",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          }
+        }
+      }
+    }
+  }
+}

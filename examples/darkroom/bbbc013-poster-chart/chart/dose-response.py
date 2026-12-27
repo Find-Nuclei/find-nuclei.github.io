@@ -1,6 +1,6 @@
 """Dose-response chart for the BBBC013 example poster (Find Nuclei Team, 2026-12-04).
 
-Reads the public analysis run beside the plate (examples/bbbc013), counts the share of positive cells in every well,
+Reads the phenotype the public analysis run names (examples/bbbc013, its `joined` folder), counts the share of positive cells in every well,
 fits a four-parameter logistic per compound to every well's share, and writes:
 
 - dose-response.csv: one row per well (counts, share, dose in uM, fitted value, residual).
