@@ -5,8 +5,8 @@ type: software
 authors:
   - name: Find Nuclei
     email: info@find-nuclei.com
-version: "2026-12-14"
-date-released: "2026-12-14"
+version: "2026-12-27"
+date-released: "2026-12-27"
 url: "https://find-nuclei.github.io"
 repository-code: "https://github.com/Find-Nuclei/find-nuclei.github.io"
 license: Proprietary
@@ -21,9 +21,11 @@ keywords:
   - fluorescence
   - digital-pathology
   - spatial-biology
+  - spatial-transcriptomics
 abstract: >-
   Browser-based viewer for OME-ZARR (OME-NGFF) microscopy data,
-  microscopy files, instrument plates and whole-slide images,
+  microscopy files, spatial transcriptomics runs, instrument plates,
+  whole-slide images, gels and blots,
   with GPU-accelerated rendering, shape annotations, segmentation
   label overlays, and local file access. All processing runs
   client-side with no data uploaded to any server.
